@@ -83,7 +83,7 @@ export function generateFooterSvg({ config, data, forceMode = null }) {
 
     <!-- Honest disclaimer -->
     <text x="${W - 28}" y="98" text-anchor="end" class="mono text-subtle" font-size="10">
-      Visual build simulation · customizable via profile/config.json · GitHub Actions daily refresh
+      Visual build simulation · customizable via profile/config.json · manual refresh via Actions
     </text>
   `;
 

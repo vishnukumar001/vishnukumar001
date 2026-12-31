@@ -60,6 +60,7 @@ export async function generateAllCards({
     'stats.svg': generateStatsSvg({ config, data, forceMode }),
     'languages.svg': generateLanguagesSvg({ config, data, forceMode }),
     'streak.svg': generateStreakSvg({ config, data, forceMode }),
+    'streak-summary.svg': generateStreakSvg({ config, data, forceMode }),
     'projects-header.svg': generateProjectsHeaderSvg({ config, data, forceMode }),
     'projects.svg': generateProjectsSvg({ config, data, forceMode }),
     'links-header.svg': generateLinksHeaderSvg({ config, forceMode }),

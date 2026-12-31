@@ -19,6 +19,7 @@ const EXPECTED_CARDS = [
   'stats.svg',
   'languages.svg',
   'streak.svg',
+  'streak-summary.svg',
   'projects-header.svg',
   'projects.svg',
   'project-last-zone.svg',
@@ -121,7 +122,7 @@ async function validate() {
   // 4. Validate README.md references all active cards, clickable project links, and no broken local paths
   try {
     const readme = await fs.readFile(path.join(ROOT, 'README.md'), 'utf8');
-    const readmeCards = EXPECTED_CARDS.filter((n) => n !== 'projects.svg' && n !== 'links.svg');
+    const readmeCards = EXPECTED_CARDS.filter((n) => n !== 'projects.svg' && n !== 'links.svg' && n !== 'streak.svg');
     for (const name of readmeCards) {
       check(readme.includes(`profile/assets/generated/${name}`), `README.md references ${name}`);
     }
@@ -169,8 +170,8 @@ async function validate() {
   // 5. Validate workflow YAML existence & required keys
   try {
     const wf = await fs.readFile(path.join(ROOT, '.github/workflows/profile-cards.yml'), 'utf8');
-    check(wf.includes('schedule:'), 'Workflow has scheduled daily trigger');
     check(wf.includes('workflow_dispatch:'), 'Workflow allows manual dispatch');
+    check(!wf.includes('schedule:'), 'Workflow has no automatic daily schedule trigger');
     check(wf.includes('contents: write'), 'Workflow specifies contents: write permission');
     check(wf.includes('GITHUB_TOKEN'), 'Workflow passes GITHUB_TOKEN securely via env');
     check(!SECRET_PATTERNS.some((re) => re.test(wf)), 'Workflow contains no hardcoded tokens');

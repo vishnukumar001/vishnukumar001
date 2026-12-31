@@ -33,7 +33,7 @@
 
 <!-- CARD 6: CONTRIBUTION STREAK -->
 <a href="https://github.com/vishnukumar001?tab=overview">
-  <img src="./profile/assets/generated/streak.svg" width="100%" alt="Full-year GitHub contribution calendar highlighting total contributions, longest streak, and current streak — click to view GitHub contribution activity" />
+  <img src="./profile/assets/generated/streak-summary.svg" width="100%" alt="Compact GitHub contribution summary highlighting total contributions, active days, longest streak, current streak, and historical yearly counts" />
 </a>
 
 <br /><br />

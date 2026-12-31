@@ -1,9 +1,6 @@
 name: Update Profile Cards
 
 on:
-  schedule:
-    # Runs once every day at 02:15 UTC (07:45 IST)
-    - cron: '15 2 * * *'
   workflow_dispatch:
 
 permissions:
