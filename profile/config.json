@@ -1,0 +1,258 @@
+{
+  "identity": {
+    "username": "vishnukumar001",
+    "fullName": "Vishnu Kumar",
+    "displayName": "VISHNU",
+    "handle": "@vishnukumar001",
+    "role": "CYBERSECURITY ENGINEERING",
+    "subrole": "AI Automation · AI Agents · Software Dev",
+    "education": "B.Tech CSE · GLA University, Mathura",
+    "locationFallback": "GLA University, Mathura",
+    "tagline": "Breaking things to understand how to protect them.",
+    "focusNote": "Interests: Cybersecurity, Penetration Testing, IDS, AI Agents, API Integration"
+  },
+  "avatar": {
+    "path": "profile/avatar.jpg",
+    "gridSize": 40,
+    "crop": {
+      "left": 0.25,
+      "top": 0.0,
+      "width": 0.50,
+      "height": 0.50
+    },
+    "contrast": 1.18,
+    "gamma": 1.0,
+    "backgroundThreshold": 0.86,
+    "invertLuminance": false,
+    "autoDetectFaceBg": true
+  },
+  "theme": {
+    "accentName": "coral-red",
+    "dark": {
+      "bg": "#0D1117",
+      "card": "#161B22",
+      "cardAlt": "#1C2128",
+      "border": "#30363D",
+      "text": "#F0F6FC",
+      "muted": "#8B949E",
+      "subtle": "#6E7681",
+      "accent": "#FF5A5F",
+      "accentBright": "#FF7B72",
+      "accentSoft": "#F85149",
+      "emptyCell": "#21262D",
+      "levels": ["#21262D", "#4A1E24", "#7D232A", "#BA3238", "#FF5A5F"],
+      "portraitShades": [
+        "#21262D",
+        "#451A20",
+        "#6B2228",
+        "#942A32",
+        "#BF363D",
+        "#E65257",
+        "#FF8B84"
+      ],
+      "terminalHeader": "#0D1117",
+      "green": "#3FB950",
+      "amber": "#D29922"
+    },
+    "light": {
+      "bg": "#FFFFFF",
+      "card": "#F6F8FA",
+      "cardAlt": "#FFFFFF",
+      "border": "#D0D7DE",
+      "text": "#1F2328",
+      "muted": "#656D76",
+      "subtle": "#8C959F",
+      "accent": "#CF222E",
+      "accentBright": "#E5484D",
+      "accentSoft": "#FA4549",
+      "emptyCell": "#EBEDF0",
+      "levels": ["#EBEDF0", "#FFD6D8", "#FFA3A8", "#EB5B62", "#CF222E"],
+      "portraitShades": [
+        "#EBEDF0",
+        "#5B1319",
+        "#8E1D25",
+        "#BC2E37",
+        "#DE555C",
+        "#F08B90",
+        "#FAD0D2"
+      ],
+      "terminalHeader": "#EAEEF2",
+      "green": "#1A7F37",
+      "amber": "#9A6700"
+    }
+  },
+  "aboutLog": {
+    "branch": "main",
+    "entries": [
+      {
+        "hash": "head",
+        "tag": "HEAD → main",
+        "date": "Now",
+        "type": "focus",
+        "message": "focus(cyber): B.Tech CSE @ GLA University — cybersecurity & AI agents"
+      },
+      {
+        "hash": "learn",
+        "date": "Active",
+        "type": "learn",
+        "message": "learn(sec): penetration testing, intrusion detection & Linux internals"
+      },
+      {
+        "hash": "repo",
+        "repo": "stitch_nexora_code_ai_platform",
+        "type": "feat",
+        "fallbackDate": "2026-11",
+        "message": "ship(ai): NEXORA Code — AST-slicing AI coding agent w/ provider routing"
+      },
+      {
+        "hash": "repo",
+        "repo": "learning-os-520-hour-roadmap",
+        "type": "docs",
+        "fallbackDate": "2026-11",
+        "message": "track(os): 520-hour roadmap for AI automation, agents & cybersecurity"
+      },
+      {
+        "hash": "repo",
+        "repo": "Yashi",
+        "type": "feat",
+        "fallbackDate": "2026-10",
+        "message": "build(yashi): desktop AI companion & cybersecurity co-pilot"
+      },
+      {
+        "hash": "repo",
+        "repo": "CertiChain",
+        "type": "feat",
+        "fallbackDate": "2026-09",
+        "message": "build(web3): CertiChain verifiable credentials on blockchain & IPFS"
+      }
+    ]
+  },
+  "stack": [
+    { "id": "python", "label": "Python", "category": "Language", "icon": "siPython" },
+    { "id": "java", "label": "Java", "category": "Language", "icon": "custom:java" },
+    { "id": "cpp", "label": "C++", "category": "Language", "icon": "siCplusplus" },
+    { "id": "linux", "label": "Linux", "category": "Systems", "icon": "siLinux" },
+    { "id": "git", "label": "Git", "category": "VCS", "icon": "siGit" },
+    { "id": "github", "label": "GitHub", "category": "Platform", "icon": "siGithub" },
+    { "id": "react", "label": "React", "category": "Web Dev", "icon": "siReact" },
+    { "id": "typescript", "label": "TypeScript", "category": "Language", "icon": "siTypescript" },
+    { "id": "cybersecurity", "label": "Cybersec", "category": "Domain", "icon": "custom:shield" },
+    { "id": "pentesting", "label": "Pentest", "category": "Domain", "icon": "custom:target" },
+    { "id": "ids", "label": "IDS / Sec", "category": "Domain", "icon": "custom:radar" },
+    { "id": "ai-agents", "label": "AI Agents", "category": "Interest", "icon": "custom:agent" },
+    { "id": "api", "label": "APIs", "category": "Interest", "icon": "custom:api" },
+    { "id": "webdev", "label": "Web Dev", "category": "Skill", "icon": "siHtml5" },
+    { "id": "javascript", "label": "JavaScript", "category": "Language", "icon": "siJavascript" },
+    { "id": "bash", "label": "Bash", "category": "Systems", "icon": "siGnubash" }
+  ],
+  "projects": [
+    {
+      "id": "last-zone",
+      "owner": "vishnukumar001",
+      "repo_id": 1514004329,
+      "name": "LAST ZONE",
+      "repo": "LAST-ZONE",
+      "repository_url": "https://github.com/vishnukumar001/LAST-ZONE",
+      "visibility": "public",
+      "autoSyncName": true,
+      "category": "SURVIVAL ARENA · GAME DEV",
+      "description": "3D third-person survival shooter built with Three.js, TypeScript, and Vite.",
+      "language": "TypeScript",
+      "tags": ["Three.js", "TypeScript", "Vite"],
+      "icon": "target",
+      "motif": "arena",
+      "featured": true,
+      "enabled": true
+    },
+    {
+      "id": "hackmate-ai",
+      "owner": "vishnukumar001",
+      "repo_id": null,
+      "name": "HACKMATE AI",
+      "repo": "HACKMATE-AI",
+      "repository_url": "https://github.com/vishnukumar001/HACKMATE-AI",
+      "visibility": "private",
+      "autoSyncName": true,
+      "category": "AI HACKATHON PLATFORM",
+      "description": "AI-powered hackathon workspace for problem research, idea evaluation & architecture.",
+      "language": null,
+      "tags": ["AI Platform", "Hackathons", "Workspace"],
+      "icon": "agent",
+      "motif": "nodes",
+      "featured": true,
+      "enabled": true
+    },
+    {
+      "id": "stitch-innovation",
+      "owner": "vishnukumar001",
+      "repo_id": 1457811164,
+      "name": "STITCH INNOVATION",
+      "repo": "stitch_nexora_code_ai_platform",
+      "repository_url": "https://github.com/vishnukumar001/stitch_nexora_code_ai_platform",
+      "visibility": "public",
+      "autoSyncName": true,
+      "category": "AI CODING AGENT · NEXORA",
+      "description": "Token-efficient AI coding agent featuring AST slicing & multi-provider routing.",
+      "language": "HTML",
+      "tags": ["AI Agents", "AST Slicing", "DevTools"],
+      "icon": "terminal",
+      "motif": "blocks",
+      "featured": true,
+      "enabled": true
+    },
+    {
+      "id": "yashi-ai",
+      "owner": "vishnukumar001",
+      "repo_id": 1373345059,
+      "name": "YASHI AI",
+      "repo": "Yashi",
+      "repository_url": "https://github.com/vishnukumar001/Yashi",
+      "visibility": "public",
+      "autoSyncName": true,
+      "category": "PERSONAL AI ASSISTANT",
+      "description": "Personal AI assistant combining desktop interaction, voice intelligence, automation & modular AI integrations.",
+      "language": "TypeScript",
+      "tags": ["Electron", "Gemini Live", "Python"],
+      "icon": "shield",
+      "motif": "pulse",
+      "featured": true,
+      "enabled": true
+    }
+  ],
+  "links": [
+    {
+      "id": "github",
+      "label": "GitHub",
+      "value": "@vishnukumar001",
+      "url": "https://github.com/vishnukumar001",
+      "icon": "siGithub"
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "value": "in/vishnu-kumar",
+      "url": "https://www.linkedin.com/in/vishnu-kumar-218245380/",
+      "icon": "custom:linkedin"
+    },
+    {
+      "id": "instagram",
+      "label": "Instagram",
+      "value": "@vishnujadaunn",
+      "url": "https://www.instagram.com/vishnujadaunn?knvt=MWtrMnUwdWdseGF3cA==",
+      "icon": "siInstagram"
+    },
+    {
+      "id": "email",
+      "label": "Email",
+      "value": "vrthakur17@gmail.com",
+      "url": "mailto:vrthakur17@gmail.com",
+      "icon": "siGmail"
+    }
+  ],
+  "readme": {
+    "extraVerifiedLinks": {
+      "website": "https://dreamy-elf-82a6a8.netlify.app/",
+      "x": "https://x.com/rudra_cyb"
+    }
+  }
+}

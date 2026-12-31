@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Vishnu Kumar — Animated GitHub Profile Preview</title>
+  <style>
+    :root {
+      --page-bg: #FFFFFF;
+      --bar-bg: #F6F8FA;
+      --border: #D0D7DE;
+      --text: #1F2328;
+      --muted: #656D76;
+      --accent: #CF222E;
+      --btn-bg: #FFFFFF;
+      --btn-hover: #EAEEF2;
+    }
+    html[data-theme="dark"] {
+      --page-bg: #0D1117;
+      --bar-bg: #161B22;
+      --border: #30363D;
+      --text: #F0F6FC;
+      --muted: #8B949E;
+      --accent: #FF5A5F;
+      --btn-bg: #21262D;
+      --btn-hover: #30363D;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--page-bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+    .toolbar {
+      position: relative;
+      z-index: 20;
+      background: var(--bar-bg);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 14px;
+    }
+    .dot {
+      width: 11px;
+      height: 11px;
+      border-radius: 2.5px;
+      background: var(--accent);
+      display: inline-block;
+    }
+    .meta {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+    button {
+      font: 600 12px/1 ui-monospace, SFMono-Regular, Menlo, monospace;
+      color: var(--text);
+      background: var(--btn-bg);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 8px 12px;
+      cursor: pointer;
+    }
+    button:hover { background: var(--btn-hover); }
+    button.active {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .container {
+      max-width: 1280px;
+      margin: 24px auto 56px;
+      padding: 0 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .card-frame {
+      width: 100%;
+      display: block;
+      border-radius: 14px;
+    }
+    .pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+    .pair a {
+      display: block;
+      text-decoration: none;
+      border-radius: 14px;
+      transition: transform 0.16s ease, box-shadow 0.16s ease;
+    }
+    .pair a:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+    }
+    .links-row {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+    .links-row a {
+      display: block;
+      text-decoration: none;
+      border-radius: 11px;
+      transition: transform 0.16s ease, box-shadow 0.16s ease;
+    }
+    .links-row a:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 5px 16px rgba(0, 0, 0, 0.2);
+    }
+    @media (max-width: 900px) {
+      .pair { grid-template-columns: 1fr; }
+      .links-row { grid-template-columns: 1fr; }
+    }
+    .sub-links {
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: -6px;
+    }
+    .sub-links a {
+      color: var(--accent);
+      text-decoration: none;
+      margin: 0 6px;
+    }
+    .sub-links a:hover { text-decoration: underline; }
+    .sample-banner {
+      display: none;
+      border: 1px solid #D29922;
+      background: rgba(210, 153, 34, 0.14);
+      color: #D29922;
+      border-radius: 8px;
+      padding: 10px 14px;
+      font: 600 12px ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    .sample-banner.visible { display: block; }
+  </style>
+</head>
+<body>
+  <header class="toolbar">
+    <div class="brand">
+      <span class="dot"></span>
+      <span>vishnukumar001 / README.md</span>
+      <span class="meta" id="status-meta">Loading…</span>
+    </div>
+    <div class="controls">
+      <button id="btn-dark" class="active">Dark Mode</button>
+      <button id="btn-light">Light Mode</button>
+      <button id="btn-live" class="active">Live Data</button>
+      <button id="btn-sample">Sample Data</button>
+      <button id="btn-replay">Replay Animations</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="sample-banner" id="sample-banner">
+      SAMPLE DATA MODE — Showing clearly labeled placeholder statistics and contributions for layout preview only.
+    </div>
+
+    <img class="card-frame" data-card="header.svg" alt="Header / Identity card" />
+    <img class="card-frame" data-card="about.svg" alt="About / Git Log card" />
+    <img class="card-frame" data-card="stack.svg" alt="Tech Stack card" />
+
+    <div class="pair">
+      <img class="card-frame" data-card="stats.svg" alt="GitHub Statistics card" />
+      <img class="card-frame" data-card="languages.svg" alt="Programming Languages card" />
+    </div>
+
+    <img class="card-frame" data-card="streak.svg" alt="Contribution Streak card" />
+    <img class="card-frame" data-card="projects-header.svg" alt="Featured Projects heading" />
+    <div class="pair">
+      <a href="https://github.com/vishnukumar001/LAST-ZONE" target="_blank" rel="noreferrer" aria-label="Open LAST ZONE repository on GitHub">
+        <img class="card-frame" data-card="project-last-zone.svg" alt="LAST ZONE project card" />
+      </a>
+      <a href="https://github.com/vishnukumar001/HACKMATE-AI" target="_blank" rel="noreferrer" aria-label="Open HACKMATE AI private repository on GitHub">
+        <img class="card-frame" data-card="project-hackmate-ai.svg" alt="HACKMATE AI project card (private repository)" />
+      </a>
+      <a href="https://github.com/vishnukumar001/stitch_nexora_code_ai_platform" target="_blank" rel="noreferrer" aria-label="Open STITCH INNOVATION repository on GitHub">
+        <img class="card-frame" data-card="project-stitch-innovation.svg" alt="STITCH INNOVATION project card" />
+      </a>
+      <a href="https://github.com/vishnukumar001/Yashi" target="_blank" rel="noreferrer" aria-label="Open YASHI AI repository on GitHub">
+        <img class="card-frame" data-card="project-yashi-ai.svg" alt="YASHI AI project card" />
+      </a>
+    </div>
+
+    <img class="card-frame" data-card="links-header.svg" alt="Social Links heading" />
+    <div class="links-row">
+      <a href="https://github.com/vishnukumar001" target="_blank" rel="noreferrer" aria-label="Open GitHub profile">
+        <img class="card-frame" data-card="link-github.svg" alt="GitHub link card" />
+      </a>
+      <a href="https://www.linkedin.com/in/vishnu-kumar-218245380/" target="_blank" rel="noreferrer" aria-label="Open LinkedIn profile">
+        <img class="card-frame" data-card="link-linkedin.svg" alt="LinkedIn link card" />
+      </a>
+      <a href="https://www.instagram.com/vishnujadaunn?knvt=MWtrMnUwdWdseGF3cA==" target="_blank" rel="noreferrer" aria-label="Open Instagram profile">
+        <img class="card-frame" data-card="link-instagram.svg" alt="Instagram link card" />
+      </a>
+      <a href="mailto:vrthakur17@gmail.com" aria-label="Send email to Vishnu Kumar">
+        <img class="card-frame" data-card="link-email.svg" alt="Email link card" />
+      </a>
+    </div>
+    <div class="sub-links">
+      <a href="https://dreamy-elf-82a6a8.netlify.app/" target="_blank" rel="noreferrer">Website</a> ·
+      <a href="https://x.com/rudra_cyb" target="_blank" rel="noreferrer">X</a>
+    </div>
+
+    <img class="card-frame" data-card="footer.svg" alt="Footer Build Status card" />
+  </main>
+
+  <script>
+    const params = new URLSearchParams(location.search);
+    let theme = params.get('theme') === 'light' ? 'light' : 'dark';
+    let mode = params.get('mode') === 'sample' ? 'sample' : 'live';
+    let bust = Date.now();
+
+    function applyState() {
+      document.documentElement.setAttribute('data-theme', theme);
+      document.getElementById('btn-dark').classList.toggle('active', theme === 'dark');
+      document.getElementById('btn-light').classList.toggle('active', theme === 'light');
+      document.getElementById('btn-live').classList.toggle('active', mode === 'live');
+      document.getElementById('btn-sample').classList.toggle('active', mode === 'sample');
+
+      document.querySelectorAll('img[data-card]').forEach((img) => {
+        const name = img.getAttribute('data-card');
+        img.src = `/svg/${name}?theme=${theme}&mode=${mode}&t=${bust}`;
+      });
+
+      fetch(`/api/meta?theme=${theme}&mode=${mode}`)
+        .then((r) => r.json())
+        .then((meta) => {
+          document.getElementById('status-meta').textContent =
+            `source: ${meta.source} · theme: ${theme} · snapshot: ${(meta.fetchedAt || '').slice(0, 10)}`;
+          document.getElementById('sample-banner').classList.toggle('visible', Boolean(meta.isSample));
+        })
+        .catch(() => {
+          document.getElementById('status-meta').textContent = 'error loading metadata';
+        });
+    }
+
+    document.getElementById('btn-dark').onclick = () => { theme = 'dark'; applyState(); };
+    document.getElementById('btn-light').onclick = () => { theme = 'light'; applyState(); };
+    document.getElementById('btn-live').onclick = () => { mode = 'live'; applyState(); };
+    document.getElementById('btn-sample').onclick = () => { mode = 'sample'; applyState(); };
+    document.getElementById('btn-replay').onclick = () => { bust = Date.now(); applyState(); };
+
+    applyState();
+  </script>
+</body>
+</html>

@@ -1,0 +1,324 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="310" viewBox="0 0 630 310" fill="none" role="img" aria-label="Vishnu Kumar — Programming Languages">
+  <title>Vishnu Kumar — Programming Languages</title>
+  <desc>10x10 waffle grid showing detected source-code language percentages from non-fork public GitHub repositories.</desc>
+  <style>
+    
+    :root {
+      --bg: #FFFFFF;
+      --card: #F6F8FA;
+      --card-alt: #FFFFFF;
+      --border: #D0D7DE;
+      --text: #1F2328;
+      --muted: #656D76;
+      --subtle: #8C959F;
+      --accent: #CF222E;
+      --accent-bright: #E5484D;
+      --accent-soft: #FA4549;
+      --empty: #EBEDF0;
+      --term-head: #EAEEF2;
+      --green: #1A7F37;
+      --amber: #9A6700;
+      --lvl-0: #EBEDF0;
+      --lvl-1: #FFD6D8;
+      --lvl-2: #FFA3A8;
+      --lvl-3: #EB5B62;
+      --lvl-4: #CF222E;
+      --p-0: #EBEDF0;
+      --p-1: #5B1319;
+      --p-2: #8E1D25;
+      --p-3: #BC2E37;
+      --p-4: #DE555C;
+      --p-5: #F08B90;
+      --p-6: #FAD0D2;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0D1117;
+      --card: #161B22;
+      --card-alt: #1C2128;
+      --border: #30363D;
+      --text: #F0F6FC;
+      --muted: #8B949E;
+      --subtle: #6E7681;
+      --accent: #FF5A5F;
+      --accent-bright: #FF7B72;
+      --accent-soft: #F85149;
+      --empty: #21262D;
+      --term-head: #0D1117;
+      --green: #3FB950;
+      --amber: #D29922;
+      --lvl-0: #21262D;
+      --lvl-1: #4A1E24;
+      --lvl-2: #7D232A;
+      --lvl-3: #BA3238;
+      --lvl-4: #FF5A5F;
+      --p-0: #21262D;
+      --p-1: #451A20;
+      --p-2: #6B2228;
+      --p-3: #942A32;
+      --p-4: #BF363D;
+      --p-5: #E65257;
+      --p-6: #FF8B84;
+      }
+    }
+    svg {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;
+    }
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;
+    }
+    .card-bg {
+      fill: var(--card);
+      stroke: var(--border);
+      stroke-width: 1;
+    }
+    .card-alt {
+      fill: var(--card-alt);
+      stroke: var(--border);
+      stroke-width: 1;
+    }
+    .text-main { fill: var(--text); }
+    .text-muted { fill: var(--muted); }
+    .text-subtle { fill: var(--subtle); }
+    .text-accent { fill: var(--accent); }
+    .text-green { fill: var(--green); }
+    .text-amber { fill: var(--amber); }
+    .sample-badge-bg {
+      fill: var(--amber);
+      fill-opacity: 0.16;
+      stroke: var(--amber);
+      stroke-width: 1;
+      stroke-opacity: 0.55;
+    }
+    .sample-badge-text {
+      fill: var(--amber);
+      font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+    }
+    
+    .lang-sq {
+      animation: langPop 0.35s ease both;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+    @keyframes langPop {
+      0% { opacity: 0.3; transform: scale(0.72); }
+      70% { opacity: 1; transform: scale(1.04); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+    .lang-row {
+      animation: rowFade 0.5s ease both;
+    }
+    @keyframes rowFade {
+      0% { opacity: 0.2; transform: translateX(6px); }
+      100% { opacity: 1; transform: translateX(0); }
+    }
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+  
+    <rect x="0.5" y="0.5" width="629" height="309" rx="14" class="card-bg" />
+    <rect x="24" y="22" width="10" height="10" rx="2" fill="var(--accent)" /><text x="42" y="32" class="mono text-main" font-size="13" font-weight="700" letter-spacing="0.04em">$ linguist --grid 10x10</text><text x="42" y="50" class="text-muted" font-size="12">1 square = 1% of detected code bytes across public repos</text>
+    
+
+    <!-- 10×10 grid frame -->
+    <g aria-label="10 by 10 programming language waffle grid">
+      <rect x="28.0" y="74.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.080s" />
+      <rect x="48.0" y="74.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.095s" />
+      <rect x="68.0" y="74.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.110s" />
+      <rect x="88.0" y="74.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.125s" />
+      <rect x="108.0" y="74.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.140s" />
+      <rect x="128.0" y="74.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.155s" />
+      <rect x="148.0" y="74.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.170s" />
+      <rect x="168.0" y="74.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.185s" />
+      <rect x="188.0" y="74.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.200s" />
+      <rect x="208.0" y="74.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.215s" />
+      <rect x="28.0" y="94.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.230s" />
+      <rect x="48.0" y="94.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.245s" />
+      <rect x="68.0" y="94.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.260s" />
+      <rect x="88.0" y="94.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.275s" />
+      <rect x="108.0" y="94.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.290s" />
+      <rect x="128.0" y="94.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.305s" />
+      <rect x="148.0" y="94.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.320s" />
+      <rect x="168.0" y="94.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.335s" />
+      <rect x="188.0" y="94.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.350s" />
+      <rect x="208.0" y="94.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.365s" />
+      <rect x="28.0" y="114.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.380s" />
+      <rect x="48.0" y="114.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.395s" />
+      <rect x="68.0" y="114.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.410s" />
+      <rect x="88.0" y="114.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.425s" />
+      <rect x="108.0" y="114.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.440s" />
+      <rect x="128.0" y="114.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.455s" />
+      <rect x="148.0" y="114.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.470s" />
+      <rect x="168.0" y="114.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.485s" />
+      <rect x="188.0" y="114.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.500s" />
+      <rect x="208.0" y="114.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.515s" />
+      <rect x="28.0" y="134.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.530s" />
+      <rect x="48.0" y="134.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.545s" />
+      <rect x="68.0" y="134.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.560s" />
+      <rect x="88.0" y="134.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.575s" />
+      <rect x="108.0" y="134.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.590s" />
+      <rect x="128.0" y="134.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.605s" />
+      <rect x="148.0" y="134.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.620s" />
+      <rect x="168.0" y="134.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.635s" />
+      <rect x="188.0" y="134.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.650s" />
+      <rect x="208.0" y="134.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.665s" />
+      <rect x="28.0" y="154.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.680s" />
+      <rect x="48.0" y="154.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.695s" />
+      <rect x="68.0" y="154.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.710s" />
+      <rect x="88.0" y="154.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.725s" />
+      <rect x="108.0" y="154.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.740s" />
+      <rect x="128.0" y="154.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.755s" />
+      <rect x="148.0" y="154.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.770s" />
+      <rect x="168.0" y="154.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.785s" />
+      <rect x="188.0" y="154.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.800s" />
+      <rect x="208.0" y="154.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.815s" />
+      <rect x="28.0" y="174.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.830s" />
+      <rect x="48.0" y="174.0" width="16.5" height="16.5" rx="3.5" fill="#E34C26" class="lang-sq" style="animation-delay:0.845s" />
+      <rect x="68.0" y="174.0" width="16.5" height="16.5" rx="3.5" fill="#E34C26" class="lang-sq" style="animation-delay:0.860s" />
+      <rect x="88.0" y="174.0" width="16.5" height="16.5" rx="3.5" fill="#E34C26" class="lang-sq" style="animation-delay:0.875s" />
+      <rect x="108.0" y="174.0" width="16.5" height="16.5" rx="3.5" fill="#E34C26" class="lang-sq" style="animation-delay:0.890s" />
+      <rect x="128.0" y="174.0" width="16.5" height="16.5" rx="3.5" fill="#E34C26" class="lang-sq" style="animation-delay:0.905s" />
+      <rect x="148.0" y="174.0" width="16.5" height="16.5" rx="3.5" fill="#E34C26" class="lang-sq" style="animation-delay:0.920s" />
+      <rect x="168.0" y="174.0" width="16.5" height="16.5" rx="3.5" fill="#E34C26" class="lang-sq" style="animation-delay:0.935s" />
+      <rect x="188.0" y="174.0" width="16.5" height="16.5" rx="3.5" fill="#E34C26" class="lang-sq" style="animation-delay:0.950s" />
+      <rect x="208.0" y="174.0" width="16.5" height="16.5" rx="3.5" fill="#E34C26" class="lang-sq" style="animation-delay:0.965s" />
+      <rect x="28.0" y="194.0" width="16.5" height="16.5" rx="3.5" fill="#E34C26" class="lang-sq" style="animation-delay:0.980s" />
+      <rect x="48.0" y="194.0" width="16.5" height="16.5" rx="3.5" fill="#E34C26" class="lang-sq" style="animation-delay:0.995s" />
+      <rect x="68.0" y="194.0" width="16.5" height="16.5" rx="3.5" fill="#E34C26" class="lang-sq" style="animation-delay:1.010s" />
+      <rect x="88.0" y="194.0" width="16.5" height="16.5" rx="3.5" fill="#E34C26" class="lang-sq" style="animation-delay:1.025s" />
+      <rect x="108.0" y="194.0" width="16.5" height="16.5" rx="3.5" fill="#E34C26" class="lang-sq" style="animation-delay:1.040s" />
+      <rect x="128.0" y="194.0" width="16.5" height="16.5" rx="3.5" fill="#E34C26" class="lang-sq" style="animation-delay:1.055s" />
+      <rect x="148.0" y="194.0" width="16.5" height="16.5" rx="3.5" fill="#E34C26" class="lang-sq" style="animation-delay:1.070s" />
+      <rect x="168.0" y="194.0" width="16.5" height="16.5" rx="3.5" fill="#E34C26" class="lang-sq" style="animation-delay:1.085s" />
+      <rect x="188.0" y="194.0" width="16.5" height="16.5" rx="3.5" fill="#E34C26" class="lang-sq" style="animation-delay:1.100s" />
+      <rect x="208.0" y="194.0" width="16.5" height="16.5" rx="3.5" fill="#E34C26" class="lang-sq" style="animation-delay:1.115s" />
+      <rect x="28.0" y="214.0" width="16.5" height="16.5" rx="3.5" fill="#E34C26" class="lang-sq" style="animation-delay:1.130s" />
+      <rect x="48.0" y="214.0" width="16.5" height="16.5" rx="3.5" fill="#E34C26" class="lang-sq" style="animation-delay:1.145s" />
+      <rect x="68.0" y="214.0" width="16.5" height="16.5" rx="3.5" fill="#E34C26" class="lang-sq" style="animation-delay:1.160s" />
+      <rect x="88.0" y="214.0" width="16.5" height="16.5" rx="3.5" fill="#E34C26" class="lang-sq" style="animation-delay:1.175s" />
+      <rect x="108.0" y="214.0" width="16.5" height="16.5" rx="3.5" fill="#E34C26" class="lang-sq" style="animation-delay:1.190s" />
+      <rect x="128.0" y="214.0" width="16.5" height="16.5" rx="3.5" fill="#E34C26" class="lang-sq" style="animation-delay:1.205s" />
+      <rect x="148.0" y="214.0" width="16.5" height="16.5" rx="3.5" fill="#3572A5" class="lang-sq" style="animation-delay:1.220s" />
+      <rect x="168.0" y="214.0" width="16.5" height="16.5" rx="3.5" fill="#3572A5" class="lang-sq" style="animation-delay:1.235s" />
+      <rect x="188.0" y="214.0" width="16.5" height="16.5" rx="3.5" fill="#3572A5" class="lang-sq" style="animation-delay:1.250s" />
+      <rect x="208.0" y="214.0" width="16.5" height="16.5" rx="3.5" fill="#3572A5" class="lang-sq" style="animation-delay:1.265s" />
+      <rect x="28.0" y="234.0" width="16.5" height="16.5" rx="3.5" fill="#3572A5" class="lang-sq" style="animation-delay:1.280s" />
+      <rect x="48.0" y="234.0" width="16.5" height="16.5" rx="3.5" fill="#3572A5" class="lang-sq" style="animation-delay:1.295s" />
+      <rect x="68.0" y="234.0" width="16.5" height="16.5" rx="3.5" fill="#3572A5" class="lang-sq" style="animation-delay:1.310s" />
+      <rect x="88.0" y="234.0" width="16.5" height="16.5" rx="3.5" fill="#3572A5" class="lang-sq" style="animation-delay:1.325s" />
+      <rect x="108.0" y="234.0" width="16.5" height="16.5" rx="3.5" fill="#3572A5" class="lang-sq" style="animation-delay:1.340s" />
+      <rect x="128.0" y="234.0" width="16.5" height="16.5" rx="3.5" fill="#3572A5" class="lang-sq" style="animation-delay:1.355s" />
+      <rect x="148.0" y="234.0" width="16.5" height="16.5" rx="3.5" fill="#3572A5" class="lang-sq" style="animation-delay:1.370s" />
+      <rect x="168.0" y="234.0" width="16.5" height="16.5" rx="3.5" fill="#3572A5" class="lang-sq" style="animation-delay:1.385s" />
+      <rect x="188.0" y="234.0" width="16.5" height="16.5" rx="3.5" fill="#3572A5" class="lang-sq" style="animation-delay:1.400s" />
+      <rect x="208.0" y="234.0" width="16.5" height="16.5" rx="3.5" fill="#3572A5" class="lang-sq" style="animation-delay:1.415s" />
+      <rect x="28.0" y="254.0" width="16.5" height="16.5" rx="3.5" fill="#3572A5" class="lang-sq" style="animation-delay:1.430s" />
+      <rect x="48.0" y="254.0" width="16.5" height="16.5" rx="3.5" fill="#3572A5" class="lang-sq" style="animation-delay:1.445s" />
+      <rect x="68.0" y="254.0" width="16.5" height="16.5" rx="3.5" fill="#3572A5" class="lang-sq" style="animation-delay:1.460s" />
+      <rect x="88.0" y="254.0" width="16.5" height="16.5" rx="3.5" fill="#3572A5" class="lang-sq" style="animation-delay:1.475s" />
+      <rect x="108.0" y="254.0" width="16.5" height="16.5" rx="3.5" fill="#3572A5" class="lang-sq" style="animation-delay:1.490s" />
+      <rect x="128.0" y="254.0" width="16.5" height="16.5" rx="3.5" fill="#3572A5" class="lang-sq" style="animation-delay:1.505s" />
+      <rect x="148.0" y="254.0" width="16.5" height="16.5" rx="3.5" fill="#E3B341" class="lang-sq" style="animation-delay:1.520s" />
+      <rect x="168.0" y="254.0" width="16.5" height="16.5" rx="3.5" fill="#E3B341" class="lang-sq" style="animation-delay:1.535s" />
+      <rect x="188.0" y="254.0" width="16.5" height="16.5" rx="3.5" fill="#663399" class="lang-sq" style="animation-delay:1.550s" />
+      <rect x="208.0" y="254.0" width="16.5" height="16.5" rx="3.5" fill="#663399" class="lang-sq" style="animation-delay:1.565s" />
+    </g>
+
+    <!-- Legend -->
+    <g>
+      <g transform="translate(262, 84)">
+          <g class="lang-row" style="animation-delay:0.18s">
+            <rect x="0" y="-9" width="11" height="11" rx="2.5" fill="#3178C6" />
+            <text x="19" y="1" class="text-main" font-size="12.5" font-weight="600">TypeScript</text>
+            <!-- Proportional bar -->
+            <rect x="128" y="-7" width="128" height="7" rx="3" fill="var(--empty)" opacity="0.7" />
+            <rect x="128" y="-7" width="64.9" height="7" rx="3" fill="#3178C6" />
+            <text x="340" y="1" text-anchor="end" class="mono text-muted" font-size="11.5" font-weight="600">50.7%</text>
+          </g>
+        </g>
+      <g transform="translate(262, 108)">
+          <g class="lang-row" style="animation-delay:0.24s">
+            <rect x="0" y="-9" width="11" height="11" rx="2.5" fill="#E34C26" />
+            <text x="19" y="1" class="text-main" font-size="12.5" font-weight="600">HTML</text>
+            <!-- Proportional bar -->
+            <rect x="128" y="-7" width="128" height="7" rx="3" fill="var(--empty)" opacity="0.7" />
+            <rect x="128" y="-7" width="32.1" height="7" rx="3" fill="#E34C26" />
+            <text x="340" y="1" text-anchor="end" class="mono text-muted" font-size="11.5" font-weight="600">25.1%</text>
+          </g>
+        </g>
+      <g transform="translate(262, 132)">
+          <g class="lang-row" style="animation-delay:0.30s">
+            <rect x="0" y="-9" width="11" height="11" rx="2.5" fill="#3572A5" />
+            <text x="19" y="1" class="text-main" font-size="12.5" font-weight="600">Python</text>
+            <!-- Proportional bar -->
+            <rect x="128" y="-7" width="128" height="7" rx="3" fill="var(--empty)" opacity="0.7" />
+            <rect x="128" y="-7" width="25.7" height="7" rx="3" fill="#3572A5" />
+            <text x="340" y="1" text-anchor="end" class="mono text-muted" font-size="11.5" font-weight="600">20.1%</text>
+          </g>
+        </g>
+      <g transform="translate(262, 156)">
+          <g class="lang-row" style="animation-delay:0.36s">
+            <rect x="0" y="-9" width="11" height="11" rx="2.5" fill="#E3B341" />
+            <text x="19" y="1" class="text-main" font-size="12.5" font-weight="600">JavaScript</text>
+            <!-- Proportional bar -->
+            <rect x="128" y="-7" width="128" height="7" rx="3" fill="var(--empty)" opacity="0.7" />
+            <rect x="128" y="-7" width="3.0" height="7" rx="3" fill="#E3B341" />
+            <text x="340" y="1" text-anchor="end" class="mono text-muted" font-size="11.5" font-weight="600">2.0%</text>
+          </g>
+        </g>
+      <g transform="translate(262, 180)">
+          <g class="lang-row" style="animation-delay:0.42s">
+            <rect x="0" y="-9" width="11" height="11" rx="2.5" fill="#663399" />
+            <text x="19" y="1" class="text-main" font-size="12.5" font-weight="600">CSS</text>
+            <!-- Proportional bar -->
+            <rect x="128" y="-7" width="128" height="7" rx="3" fill="var(--empty)" opacity="0.7" />
+            <rect x="128" y="-7" width="3.0" height="7" rx="3" fill="#663399" />
+            <text x="340" y="1" text-anchor="end" class="mono text-muted" font-size="11.5" font-weight="600">1.4%</text>
+          </g>
+        </g>
+      <g transform="translate(262, 204)">
+          <g class="lang-row" style="animation-delay:0.48s">
+            <rect x="0" y="-9" width="11" height="11" rx="2.5" fill="#3FB950" />
+            <text x="19" y="1" class="text-main" font-size="12.5" font-weight="600">Shell</text>
+            <!-- Proportional bar -->
+            <rect x="128" y="-7" width="128" height="7" rx="3" fill="var(--empty)" opacity="0.7" />
+            <rect x="128" y="-7" width="3.0" height="7" rx="3" fill="#3FB950" />
+            <text x="340" y="1" text-anchor="end" class="mono text-muted" font-size="11.5" font-weight="600">0.3%</text>
+          </g>
+        </g>
+      <g transform="translate(262, 228)">
+          <g class="lang-row" style="animation-delay:0.54s">
+            <rect x="0" y="-9" width="11" height="11" rx="2.5" fill="#9A6700" />
+            <text x="19" y="1" class="text-main" font-size="12.5" font-weight="600">Batchfile</text>
+            <!-- Proportional bar -->
+            <rect x="128" y="-7" width="128" height="7" rx="3" fill="var(--empty)" opacity="0.7" />
+            <rect x="128" y="-7" width="3.0" height="7" rx="3" fill="#9A6700" />
+            <text x="340" y="1" text-anchor="end" class="mono text-muted" font-size="11.5" font-weight="600">0.2%</text>
+          </g>
+        </g>
+      <g transform="translate(262, 252)">
+          <g class="lang-row" style="animation-delay:0.60s">
+            <rect x="0" y="-9" width="11" height="11" rx="2.5" fill="#8B949E" />
+            <text x="19" y="1" class="text-main" font-size="12.5" font-weight="600">Other</text>
+            <!-- Proportional bar -->
+            <rect x="128" y="-7" width="128" height="7" rx="3" fill="var(--empty)" opacity="0.7" />
+            <rect x="128" y="-7" width="3.0" height="7" rx="3" fill="#8B949E" />
+            <text x="340" y="1" text-anchor="end" class="mono text-muted" font-size="11.5" font-weight="600">0.2%</text>
+          </g>
+        </g>
+    </g>
+
+    <!-- Honest methodology note -->
+    <text x="24" y="296" class="mono text-subtle" font-size="10">
+      Note: GitHub percentages measure detected source-code bytes, not time spent coding.
+    </text>
+  
+</svg>

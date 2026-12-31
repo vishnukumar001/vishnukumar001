@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="308" height="68" viewBox="0 0 308 68" fill="none" role="img" aria-label="LinkedIn — in/vishnu-kumar">
+  <title>LinkedIn — in/vishnu-kumar</title>
+  <desc>Click to open LinkedIn (https://www.linkedin.com/in/vishnu-kumar-218245380/)</desc>
+  <style>
+    
+    :root {
+      --bg: #FFFFFF;
+      --card: #F6F8FA;
+      --card-alt: #FFFFFF;
+      --border: #D0D7DE;
+      --text: #1F2328;
+      --muted: #656D76;
+      --subtle: #8C959F;
+      --accent: #CF222E;
+      --accent-bright: #E5484D;
+      --accent-soft: #FA4549;
+      --empty: #EBEDF0;
+      --term-head: #EAEEF2;
+      --green: #1A7F37;
+      --amber: #9A6700;
+      --lvl-0: #EBEDF0;
+      --lvl-1: #FFD6D8;
+      --lvl-2: #FFA3A8;
+      --lvl-3: #EB5B62;
+      --lvl-4: #CF222E;
+      --p-0: #EBEDF0;
+      --p-1: #5B1319;
+      --p-2: #8E1D25;
+      --p-3: #BC2E37;
+      --p-4: #DE555C;
+      --p-5: #F08B90;
+      --p-6: #FAD0D2;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0D1117;
+      --card: #161B22;
+      --card-alt: #1C2128;
+      --border: #30363D;
+      --text: #F0F6FC;
+      --muted: #8B949E;
+      --subtle: #6E7681;
+      --accent: #FF5A5F;
+      --accent-bright: #FF7B72;
+      --accent-soft: #F85149;
+      --empty: #21262D;
+      --term-head: #0D1117;
+      --green: #3FB950;
+      --amber: #D29922;
+      --lvl-0: #21262D;
+      --lvl-1: #4A1E24;
+      --lvl-2: #7D232A;
+      --lvl-3: #BA3238;
+      --lvl-4: #FF5A5F;
+      --p-0: #21262D;
+      --p-1: #451A20;
+      --p-2: #6B2228;
+      --p-3: #942A32;
+      --p-4: #BF363D;
+      --p-5: #E65257;
+      --p-6: #FF8B84;
+      }
+    }
+    svg {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;
+    }
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;
+    }
+    .card-bg {
+      fill: var(--card);
+      stroke: var(--border);
+      stroke-width: 1;
+    }
+    .card-alt {
+      fill: var(--card-alt);
+      stroke: var(--border);
+      stroke-width: 1;
+    }
+    .text-main { fill: var(--text); }
+    .text-muted { fill: var(--muted); }
+    .text-subtle { fill: var(--subtle); }
+    .text-accent { fill: var(--accent); }
+    .text-green { fill: var(--green); }
+    .text-amber { fill: var(--amber); }
+    .sample-badge-bg {
+      fill: var(--amber);
+      fill-opacity: 0.16;
+      stroke: var(--amber);
+      stroke-width: 1;
+      stroke-opacity: 0.55;
+    }
+    .sample-badge-text {
+      fill: var(--amber);
+      font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+    }
+    
+  .link-tile {
+    animation: linkIn 0.5s ease both;
+  }
+  @keyframes linkIn {
+    0% { opacity: 0.22; transform: translateY(6px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+  <g class="link-tile" style="animation-delay:0.16s">
+    <rect x="0.5" y="0.5" width="307.0" height="67.0" rx="11" class="card-bg" />
+    <rect x="18" y="0" width="44" height="2.8" rx="1.4" fill="var(--accent)" opacity="0.88" />
+    <!-- Left icon square -->
+    <rect x="14" y="13" width="42" height="42" rx="9" fill="var(--bg)" stroke="var(--border)" stroke-width="1" />
+    <g transform="translate(23, 22) scale(1.0000)" style="color:var(--accent)"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.125 2.062 2.062 0 0 1 0 4.125zM7.119 20.452H3.555V9h3.564v11.452z"/></g>
+    <!-- Label & handle -->
+    <text x="68" y="31" class="text-main" font-size="14.5" font-weight="700">LinkedIn</text>
+    <text x="68" y="49" class="mono text-muted" font-size="11.2">in/vishnu-kumar</text>
+    <!-- Right arrow / status -->
+    <g transform="translate(278, 14) scale(0.6250)" style="color:var(--accent)"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M7 17L17 7M9 7h8v8"/>
+  </g></g>
+  </g>
+</svg>

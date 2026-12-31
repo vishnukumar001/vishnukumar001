@@ -2,14 +2,26 @@
   "name": "vishnukumar001-profile",
   "private": true,
   "version": "1.0.0",
-  "description": "Quality checks for the vishnukumar001 GitHub profile repository.",
+  "description": "Animated contribution-square GitHub profile README and quality checks for vishnukumar001.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
   "scripts": {
     "check:alt": "node scripts/check-image-alt-text.mjs",
     "check:local": "node scripts/check-local-links.mjs",
     "check:svg": "node scripts/check-svg-assets.mjs",
-    "check": "npm run check:local && npm run check:svg && npm run check:alt"
+    "check": "npm run check:local && npm run check:svg && npm run check:alt",
+    "fetch": "node profile/fetch.mjs",
+    "generate": "node profile/generate.mjs",
+    "build": "node profile/fetch.mjs && node profile/generate.mjs",
+    "build:sample": "node profile/generate.mjs --sample",
+    "build:cached": "node profile/generate.mjs --cached",
+    "preview": "node preview/server.mjs",
+    "validate": "node profile/validate.mjs"
   },
-  "engines": {
-    "node": ">=20"
+  "dependencies": {
+    "sharp": "^0.34.5",
+    "simple-icons": "^15.0.0"
   }
 }

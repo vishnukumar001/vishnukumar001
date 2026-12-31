@@ -1,289 +1,111 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=Vishnu%20Kumar&fontSize=70&animation=twinkling" alt="Vishnu Kumar profile header" />
-</p>
+<div align="center">
 
-<!-- Title -->
-<h3 align="center">
-    <samp>
-        &gt; Hey There!, I am
-        <b><a target="_blank" href="https://www.linkedin.com/in/vishnu-kumar-218245380/">Vishnu Kumar</a></b>
-    </samp>
-</h3>
-
-<br>
-
-<p align="center">
-<samp>
-「 Breaking things to understand how to protect them • Aspiring Cybersecurity Professional &amp; Bug Bounty Hunter 」
-</samp>
-</p>
-
-<p align="center">
-  <a href="https://dreamy-elf-82a6a8.netlify.app/">
-    <img src="https://img.shields.io/badge/Portfolio-live-22c55e?style=flat-square&logo=netlify" alt="Portfolio live site" />
-  </a>
-  <a href="https://github.com/vishnukumar001/vishnukumar001">
-    <img src="https://img.shields.io/badge/profile%20repo-system%20README-a78bfa?style=flat-square&logo=github" alt="Profile repository badge" />
-  </a>
-  <a href="./docs/pages/COLLAB.md">
-    <img src="https://img.shields.io/badge/open%20to-collaboration-f59e0b?style=flat-square" alt="Open to collaboration" />
-  </a>
-</p>
-
-
-<p align="center">
-  <img src="./docs/assets/svg/system/start_here_control_surface.svg" width="92%" alt="Start Here control surface linking the README to the website, labs, and collaboration path" />
-</p>
-
-<p align="center">
-  <a href="https://dreamy-elf-82a6a8.netlify.app/"><b>Website</b></a>
-  &nbsp;|&nbsp;
-  <a href="./docs/pages/PROJECTS.md"><b>Projects</b></a>
-  &nbsp;|&nbsp;
-  <a href="./docs/pages/COLLAB.md"><b>Collaboration</b></a>
-</p>
-
-[![divider_arc_reactor](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_cyber_cycle.svg)](https://github.com/vishnukumar001)
-
-<!-- Title -->
-<p align="center">
-  <img src="./docs/assets/svg/pages/system_access_title.svg" width="100%" alt="System access section title" />
-</p>
-
-<p align="center">
-
-<a href="https://dreamy-elf-82a6a8.netlify.app/">
-  <img width="82%" src="./docs/assets/svg/system/portal_main.svg" alt="Vishnu System portal" />
+<!-- CARD 1: HEADER / IDENTITY -->
+<a href="https://github.com/vishnukumar001">
+  <img src="./profile/assets/generated/header.svg" width="100%" alt="Vishnu Kumar — contribution-square pixel portrait and animated VISHNU header banner" />
 </a>
 
-</p>
+<br /><br />
 
-<p align="center">
+<!-- CARD 2: ABOUT / GIT LOG -->
+<img src="./profile/assets/generated/about.svg" width="100%" alt="Terminal-style git log summarizing Vishnu Kumar's focus, learning areas, and repository milestones" />
 
-<a href="https://github.com/vishnukumar001/Yashi">
-  <img width="32%" src="./docs/assets/svg/system/neural_lab.svg" alt="Yashi AI Desktop Assistant" />
-</a>
-<a href="https://github.com/vishnukumar001/CertiChain">
-  <img width="32%" src="./docs/assets/svg/system/molecule_lab.svg" alt="CertiChain Blockchain Credentials" />
-</a>
-<a href="https://github.com/vishnukumar001/Linux-Journey">
-  <img width="32%" src="./docs/assets/svg/system/model_forge.svg" alt="Linux &amp; Security Journey" />
-</a>
+<br /><br />
 
-</p>
+<!-- CARD 3: TECH STACK -->
+<img src="./profile/assets/generated/stack.svg" width="100%" alt="Animated square technology tiles covering Python, Java, C++, Linux, Git, GitHub, React, TypeScript, cybersecurity, and AI interests" />
 
-<p align="center">
-  <a href="./docs/pages/PROJECTS.md">
-    <img width="34%" src="./docs/assets/svg/system/explore_labs_button.svg" alt="Explore Projects" />
-  </a>
-</p>
+<br /><br />
 
-
-[![divider_moving_neon_gradient](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_cyber_cycle_mirrored.svg)](https://github.com/vishnukumar001)
-
-<p align="center">
-  <img src="./docs/assets/svg/pages/hirad_core.svg" width="100%" alt="System core panel" />
-</p>
-
-
-[![divider_moving_neon_gradient](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_data_capsul.svg)](https://github.com/vishnukumar001)
-
-
-# 🛠 Technologies, Projects, and Domains
-
-<table border="0" cellspacing="10" cellpadding="0">
-<tr>
-
-<!-- LEFT: TOOLS -->
-<td width="420" valign="top" align="center">
-
-<h3>🛠 Technologies</h3>
-<br>
-
-<table align="center" cellspacing="0" cellpadding="6">
+<!-- CARDS 4 & 5: GITHUB STATISTICS + PROGRAMMING LANGUAGES (HALF-WIDTH PAIR) -->
+<table width="100%" cellspacing="0" cellpadding="0" border="0">
   <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="32" alt="Python"/></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg" width="32" alt="Bash"/></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="32" alt="Linux"/></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="32" alt="Git"/></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="32" alt="GitHub"/></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="32" alt="JavaScript"/></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="32" alt="HTML5"/></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="32" alt="MySQL"/></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="32" alt="Docker"/></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg" height="32" alt="Postman"/></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="32" alt="VS Code"/></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vim/vim-original.svg" width="32" alt="Vim"/></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" width="32" alt="Figma"/></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="32" alt="TypeScript"/></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="32" alt="React"/></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="32" alt="C"/></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/networkx/networkx-original.svg" width="32" alt="Networking"/></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" width="32" alt="Nginx"/></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/electron/electron-original.svg" width="32" alt="Electron"/></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="32" alt="FastAPI"/></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="32" alt="Node.js"/></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/markdown/markdown-original.svg" width="32" alt="Markdown"/></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="32" alt="MongoDB"/></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ubuntu/ubuntu-plain.svg" width="32" alt="Ubuntu"/></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecloud/googlecloud-original.svg" width="32" alt="Cloud"/></td>
+    <td width="50%" valign="top" style="padding:0 6px 0 0; border:none;">
+      <img src="./profile/assets/generated/stats.svg" width="100%" alt="Logarithmically scaled square towers for commits, pull requests, issues, stars, and public repositories" />
+    </td>
+    <td width="50%" valign="top" style="padding:0 0 0 6px; border:none;">
+      <img src="./profile/assets/generated/languages.svg" width="100%" alt="10 by 10 waffle grid showing detected code-byte language percentages across public non-fork repositories" />
+    </td>
   </tr>
 </table>
 
-</td>
+<br />
 
-<!-- PROJECTS -->
-<td width="260" valign="top" align="center">
+<!-- CARD 6: CONTRIBUTION STREAK -->
+<img src="./profile/assets/generated/streak.svg" width="100%" alt="Full-year GitHub contribution calendar highlighting total contributions, longest streak, and current streak" />
 
-<h3>🧪 Projects</h3>
-<br>
+<br /><br />
 
-<div style="width:220px;">
-  <a href="docs/pages/PROJECTS.md">
-    <img src="docs/assets/svg/pages/tech_projects_panel.svg" width="220" alt="Projects navigation panel">
-  </a>
+<!-- CARD 7: PROJECT PORTFOLIO (4 INDEPENDENTLY CLICKABLE CARDS) -->
+<!-- PROJECTS:START -->
+<img src="./profile/assets/generated/projects-header.svg" width="100%" alt="Featured Projects — LAST ZONE, HACKMATE AI, STITCH INNOVATION, YASHI AI" />
+
+<table width="100%" cellspacing="0" cellpadding="0" border="0">
+  <tr>
+    <td width="50%" valign="top" style="padding:10px 6px 0 0; border:none;">
+      <a href="https://github.com/vishnukumar001/LAST-ZONE">
+        <img src="./profile/assets/generated/project-last-zone.svg" width="100%" alt="LAST ZONE — 3D third-person survival shooter built with Three.js, TypeScript, and Vite. (Public repository)" />
+      </a>
+    </td>
+    <td width="50%" valign="top" style="padding:10px 0 0 6px; border:none;">
+      <a href="https://github.com/vishnukumar001/HACKMATE-AI">
+        <img src="./profile/assets/generated/project-hackmate-ai.svg" width="100%" alt="HACKMATE AI — AI-powered hackathon workspace for problem research, idea evaluation &amp; architecture. (Private repository — requires authorized GitHub access)" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" style="padding:12px 6px 0 0; border:none;">
+      <a href="https://github.com/vishnukumar001/stitch_nexora_code_ai_platform">
+        <img src="./profile/assets/generated/project-stitch-innovation.svg" width="100%" alt="STITCH INNOVATION — Token-efficient AI coding agent featuring AST slicing &amp; multi-provider routing. (Public repository)" />
+      </a>
+    </td>
+    <td width="50%" valign="top" style="padding:12px 0 0 6px; border:none;">
+      <a href="https://github.com/vishnukumar001/Yashi">
+        <img src="./profile/assets/generated/project-yashi-ai.svg" width="100%" alt="YASHI AI — Personal AI assistant combining desktop interaction, voice intelligence, automation &amp; modular AI integrations. (Public repository)" />
+      </a>
+    </td>
+  </tr>
+</table>
+<!-- PROJECTS:END -->
+
+<br />
+
+<!-- CARD 8: SOCIAL LINKS -->
+<!-- LINKS:START -->
+<img src="./profile/assets/generated/links-header.svg" width="100%" alt="Social and contact links" />
+
+<table width="100%" cellspacing="0" cellpadding="0" border="0">
+  <tr>
+    <td width="25.00%" valign="top" style="padding:10px 6px 0 0; border:none;">
+      <a href="https://github.com/vishnukumar001">
+        <img src="./profile/assets/generated/link-github.svg" width="100%" alt="GitHub — @vishnukumar001" />
+      </a>
+    </td>
+    <td width="25.00%" valign="top" style="padding:10px 6px 0 6px; border:none;">
+      <a href="https://www.linkedin.com/in/vishnu-kumar-218245380/">
+        <img src="./profile/assets/generated/link-linkedin.svg" width="100%" alt="LinkedIn — in/vishnu-kumar" />
+      </a>
+    </td>
+    <td width="25.00%" valign="top" style="padding:10px 6px 0 6px; border:none;">
+      <a href="https://www.instagram.com/vishnujadaunn?knvt=MWtrMnUwdWdseGF3cA==">
+        <img src="./profile/assets/generated/link-instagram.svg" width="100%" alt="Instagram — @vishnujadaunn" />
+      </a>
+    </td>
+    <td width="25.00%" valign="top" style="padding:10px 0 0 6px; border:none;">
+      <a href="mailto:vrthakur17@gmail.com">
+        <img src="./profile/assets/generated/link-email.svg" width="100%" alt="Email — vrthakur17@gmail.com" />
+      </a>
+    </td>
+  </tr>
+</table>
+<p>
+  <sub><a href="https://dreamy-elf-82a6a8.netlify.app/">Website</a>&nbsp;·&nbsp;<a href="https://x.com/rudra_cyb">X</a></sub>
+</p>
+<!-- LINKS:END -->
+
+<br />
+
+<!-- CARD 9: FOOTER / BUILD STATUS -->
+<img src="./profile/assets/generated/footer.svg" width="100%" alt="Simulated contribution-square build progress bar showing Everything up-to-date" />
+
 </div>
-
-</td>
-
-<!-- FOCUS DOMAINS -->
-<td width="260" valign="top" align="center">
-
-<h3>🛡️ Focus Domains</h3>
-<br>
-
-<div style="width:220px;">
-    <a href="docs/pages/AI_DOMAIN.md">
-        <img src="docs/assets/svg/pages/ai_domains.svg" width="220" alt="Focus domains navigation panel">
-    </a>
-</div>
-
-</td>
-
-</tr>
-</table>
-
-[![divider_moving_neon_gradient](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_circuit_pulse_bar.svg)](https://github.com/vishnukumar001)
-
-### 📊 Vital Statistics
-
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=vishnukumar001&theme=radical" alt="Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vishnukumar001&theme=radical" alt="GitHub profile contribution summary" />
-</p>    
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=vishnukumar001&label=PROFILE%20VIEWS&color=36BCF7&style=flat-square" alt="Views" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/github/stars/vishnukumar001?label=Total%20Stars&style=flat-square&color=36BCF7&labelColor=000000" alt="Total Stars" />
-  &nbsp;
-  <img src="https://img.shields.io/github/followers/vishnukumar001?label=Followers&style=flat-square&color=36BCF7&labelColor=000000" alt="Followers" />
-</p>
-
-[![divider_twin_serpant](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_dual_energy_tracks.svg)](https://github.com/vishnukumar001)
-
-<table width="100%" border="0" cellspacing="10" cellpadding="0">
-<tr>
-
-<!-- LEFT: COLLAB -->
-<td width="33%" valign="top">
-
-<h2>🤝 Collaboration</h2>
-
-I’m open to collaborating on:
-
-<ul>
-  <li>Web application security &amp; penetration testing</li>
-  <li>Bug bounty hunting methodology &amp; recon</li>
-  <li>Python automation &amp; security tooling</li>
-  <li>AI desktop assistants &amp; developer co-pilots</li>
-</ul>
-
-</td>
-
-<!-- MIDDLE: PANEL -->
-<td width="34%" align="center" valign="middle">
-    <a href="docs/pages/COLLAB.md">
-        <img src="docs/assets/svg/pages/collaboration_panel.svg" width="200px" alt="Collaboration navigation panel" />
-    </a>
-</td>
-
-<!-- RIGHT: CONTACT -->
-<td width="33%" valign="top" align="center">
-
-<h2>📫 Contact</h2>
-
-<br>
-
-<a href="https://dreamy-elf-82a6a8.netlify.app/">
-  <img src="https://img.shields.io/badge/Personal%20Website-dreamy--elf-36BCF7?style=for-the-badge&logo=netlify" alt="Personal website link">
-</a>
-<br><br>
-
-<a href="mailto:vrthakur17@gmail.com">
-  <img src="https://img.shields.io/badge/email-vrthakur17%40gmail.com-red?style=for-the-badge&logo=gmail" alt="Email contact link">
-</a>
-<br><br>
-
-<a href="https://www.linkedin.com/in/vishnu-kumar-218245380/">
-  <img src="https://img.shields.io/badge/linkedin-vishnu--kumar-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn profile link">
-</a>
-<br><br>
-
-<a href="https://x.com/rudra_cyb">
-  <img src="https://img.shields.io/badge/X-rudra__cyb-000000?style=for-the-badge&logo=x" alt="X profile link">
-</a>
-
-</td>
-
-</tr>
-</table>
-
-[![divider_twin_serpant](https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_dual_energy_tracks.svg)](https://github.com/vishnukumar001)
-
-<p align="center">
-⚡ Breaking things to understand how to protect them. 🔐
-</p>
-<p align="center">
-Star ⭐ the repos if they helped you!
-</p>
-
-<p align="center">
-  <a href="./.github/CODE_OF_CONDUCT.md">Code of Conduct</a> ·
-  <a href="./.github/CONTRIBUTING.md">Contributing</a> ·
-  <a href="./.github/SECURITY.md">Security</a> ·
-  <a href="./docs/README.md">Docs</a> ·
-  <a href="./docs/pages/COLLAB.md">Collaboration</a> ·
-  <a href="./docs/meta/ROADMAP.md">Roadmap</a> ·
-  <a href="./docs/meta/STYLE_GUIDE.md">Style Guide</a> ·
-  <a href="./docs/meta/VISUAL_AUDIT.md">Visual Audit</a> ·
-  <a href="./docs/meta/SHOWCASE_STRATEGY.md">Showcase Strategy</a> ·
-  <a href="./docs/meta/ASSET_INDEX.md">Asset Index</a>
-</p>
-
-
-
-<p align="center">
-    <a href="docs/easter-eggs/easter_egg.md">
-        <img src="https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/icons/devops/icon_heartbeat_node.svg" width="20px" alt="Hidden easter egg link">
-    </a>
-</p>
-
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer&width=100" alt="Profile footer wave"/>
-</p>

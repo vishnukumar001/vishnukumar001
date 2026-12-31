@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="70" viewBox="0 0 1280 70" fill="none" role="img" aria-label="Vishnu Kumar — Featured Projects Header">
+  <title>Vishnu Kumar — Featured Projects Header</title>
+  <desc>Section heading for the four featured GitHub projects.</desc>
+  <style>
+    
+    :root {
+      --bg: #FFFFFF;
+      --card: #F6F8FA;
+      --card-alt: #FFFFFF;
+      --border: #D0D7DE;
+      --text: #1F2328;
+      --muted: #656D76;
+      --subtle: #8C959F;
+      --accent: #CF222E;
+      --accent-bright: #E5484D;
+      --accent-soft: #FA4549;
+      --empty: #EBEDF0;
+      --term-head: #EAEEF2;
+      --green: #1A7F37;
+      --amber: #9A6700;
+      --lvl-0: #EBEDF0;
+      --lvl-1: #FFD6D8;
+      --lvl-2: #FFA3A8;
+      --lvl-3: #EB5B62;
+      --lvl-4: #CF222E;
+      --p-0: #EBEDF0;
+      --p-1: #5B1319;
+      --p-2: #8E1D25;
+      --p-3: #BC2E37;
+      --p-4: #DE555C;
+      --p-5: #F08B90;
+      --p-6: #FAD0D2;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0D1117;
+      --card: #161B22;
+      --card-alt: #1C2128;
+      --border: #30363D;
+      --text: #F0F6FC;
+      --muted: #8B949E;
+      --subtle: #6E7681;
+      --accent: #FF5A5F;
+      --accent-bright: #FF7B72;
+      --accent-soft: #F85149;
+      --empty: #21262D;
+      --term-head: #0D1117;
+      --green: #3FB950;
+      --amber: #D29922;
+      --lvl-0: #21262D;
+      --lvl-1: #4A1E24;
+      --lvl-2: #7D232A;
+      --lvl-3: #BA3238;
+      --lvl-4: #FF5A5F;
+      --p-0: #21262D;
+      --p-1: #451A20;
+      --p-2: #6B2228;
+      --p-3: #942A32;
+      --p-4: #BF363D;
+      --p-5: #E65257;
+      --p-6: #FF8B84;
+      }
+    }
+    svg {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;
+    }
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;
+    }
+    .card-bg {
+      fill: var(--card);
+      stroke: var(--border);
+      stroke-width: 1;
+    }
+    .card-alt {
+      fill: var(--card-alt);
+      stroke: var(--border);
+      stroke-width: 1;
+    }
+    .text-main { fill: var(--text); }
+    .text-muted { fill: var(--muted); }
+    .text-subtle { fill: var(--subtle); }
+    .text-accent { fill: var(--accent); }
+    .text-green { fill: var(--green); }
+    .text-amber { fill: var(--amber); }
+    .sample-badge-bg {
+      fill: var(--amber);
+      fill-opacity: 0.16;
+      stroke: var(--amber);
+      stroke-width: 1;
+      stroke-opacity: 0.55;
+    }
+    .sample-badge-text {
+      fill: var(--amber);
+      font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+    }
+    
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+  
+    <rect x="0.5" y="0.5" width="1279" height="69" rx="14" class="card-bg" />
+    <rect x="28" y="21" width="10" height="10" rx="2" fill="var(--accent)" /><text x="46" y="31" class="mono text-main" font-size="13" font-weight="700" letter-spacing="0.04em">$ ls ./featured-projects</text><text x="46" y="49" class="text-muted" font-size="12">Explicitly curated portfolio — click any project card below to open its GitHub repository</text>
+    
+    <text x="1252" y="38" text-anchor="end" class="mono text-subtle" font-size="11">4 featured · 3 public · 1 private</text>
+  
+</svg>

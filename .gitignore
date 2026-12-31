@@ -2,3 +2,10 @@
 .local/
 */playwright/*
 output/
+node_modules/
+.env
+.env.local
+profile/.cache/
+*.log
+.DS_Store
+README.backup.md
