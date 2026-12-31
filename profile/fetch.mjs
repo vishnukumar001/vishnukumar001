@@ -9,6 +9,11 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { fetchGitHubProfile } from './lib/github.mjs';
+import {
+  fetchDetailedContributionsGraphQL,
+  fetchDetailedContributionsRest,
+  buildDashboardPayload,
+} from './lib/contribution-details.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -46,6 +51,47 @@ async function main() {
   await fs.mkdir(cacheDir, { recursive: true });
   const outPath = path.join(cacheDir, 'github-data.json');
   await fs.writeFile(outPath, JSON.stringify(data, null, 2) + '\n', 'utf8');
+
+  // Build public-safe detailed daily/repository breakdown for the contribution dashboard
+  const dashboardDir = path.join(ROOT, 'dashboard/data');
+  await fs.mkdir(dashboardDir, { recursive: true });
+  const dashboardPath = path.join(dashboardDir, 'contributions.json');
+  let details = null;
+  if (data.contributions?.available) {
+    const startDate = data.contributions.startDate;
+    const endDate = data.contributions.endDate;
+    if (token) {
+      details = await fetchDetailedContributionsGraphQL(
+        username,
+        `${startDate}T00:00:00Z`,
+        `${endDate}T23:59:59Z`,
+        { token, warnings: data.warnings }
+      );
+    }
+    if (!details) {
+      details = await fetchDetailedContributionsRest(username, data.repos, {
+        startDate,
+        endDate,
+        token,
+        warnings: data.warnings,
+      });
+    }
+  }
+
+  if (details && data.contributions?.available) {
+    const dashboardPayload = buildDashboardPayload({
+      username,
+      contributions: data.contributions,
+      details,
+      source: data.source,
+      fetchedAt: data.fetchedAt,
+      isSample: false,
+    });
+    await fs.writeFile(dashboardPath, JSON.stringify(dashboardPayload, null, 2) + '\n', 'utf8');
+    console.log(`[fetch] Saved -> dashboard/data/contributions.json (coverage: ${dashboardPayload.coverage}, ${dashboardPayload.repositories.length} repos, ${dashboardPayload.days.length} days)`);
+  } else {
+    console.warn('[fetch] Detailed contribution breakdown unavailable — preserving previous dashboard/data/contributions.json if present.');
+  }
 
   console.log(`[fetch] Saved -> profile/.cache/github-data.json`);
   console.log(`[fetch] Source: ${data.source}`);

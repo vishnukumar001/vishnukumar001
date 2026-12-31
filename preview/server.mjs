@@ -56,6 +56,34 @@ const server = http.createServer(async (req, res) => {
       return;
     }
 
+    if (url.pathname === '/dashboard') {
+      res.writeHead(302, { Location: '/dashboard/' });
+      res.end();
+      return;
+    }
+
+    if (url.pathname.startsWith('/dashboard/')) {
+      const rel = url.pathname === '/dashboard/' ? 'index.html' : url.pathname.slice('/dashboard/'.length);
+      const safePath = path.resolve(ROOT, 'dashboard', rel);
+      if (!safePath.startsWith(path.resolve(ROOT, 'dashboard') + path.sep)) {
+        res.writeHead(403);
+        res.end('Forbidden');
+        return;
+      }
+      const ext = path.extname(safePath).toLowerCase();
+      const mime = {
+        '.html': 'text/html; charset=utf-8',
+        '.css': 'text/css; charset=utf-8',
+        '.js': 'application/javascript; charset=utf-8',
+        '.json': 'application/json; charset=utf-8',
+        '.svg': 'image/svg+xml; charset=utf-8',
+      }[ext] || 'application/octet-stream';
+      const content = await fs.readFile(safePath);
+      res.writeHead(200, { 'Content-Type': mime, 'Cache-Control': 'no-store' });
+      res.end(content);
+      return;
+    }
+
     if (url.pathname === '/' || url.pathname === '/index.html') {
       const html = await fs.readFile(path.join(__dirname, 'index.html'), 'utf8');
       res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8' });

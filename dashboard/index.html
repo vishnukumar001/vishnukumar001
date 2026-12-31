@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Vishnu Kumar — Contribution Activity Dashboard</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-sq" aria-hidden="true"></span>
+      <div>
+        <div class="brand-title">vishnukumar001 / contributions</div>
+        <div class="brand-sub" id="coverage-badge">Loading verified contribution data…</div>
+      </div>
+    </div>
+    <div class="controls">
+      <a class="btn-link" href="https://github.com/vishnukumar001" target="_blank" rel="noreferrer">GitHub Profile ↗</a>
+      <button id="btn-theme" type="button" aria-label="Toggle light and dark theme">Light Mode</button>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="summary-grid" id="summary-grid" aria-label="Contribution summary metrics"></section>
+
+    <section class="card calendar-card">
+      <div class="card-head">
+        <div>
+          <h1 class="mono-head"><span class="sq"></span>$ git shortlog --daily</h1>
+          <p class="muted">Hover any square for date &amp; count. Click any square (active or empty) for repository-wise breakdown.</p>
+        </div>
+        <div class="quick-actions">
+          <button type="button" class="chip" id="btn-peak-day">Peak day</button>
+          <button type="button" class="chip" id="btn-latest-day">Latest active</button>
+          <button type="button" class="chip" id="btn-today">Today</button>
+        </div>
+      </div>
+
+      <div class="calendar-scroll" id="calendar-scroll">
+        <div class="calendar-wrap">
+          <div class="month-row" id="month-row" aria-hidden="true"></div>
+          <div class="grid-body">
+            <div class="day-labels" aria-hidden="true">
+              <span></span><span>Mon</span><span></span><span>Wed</span><span></span><span>Fri</span><span></span>
+            </div>
+            <div class="cal-grid" id="cal-grid" role="grid" aria-label="Interactive GitHub contribution calendar"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cal-footer">
+        <span class="muted small" id="history-strip"></span>
+        <div class="legend" aria-label="Contribution intensity legend">
+          <span>Less</span>
+          <i class="lvl-0"></i><i class="lvl-1"></i><i class="lvl-2"></i><i class="lvl-3"></i><i class="lvl-4"></i>
+          <span>More</span>
+          <i class="best-dot"></i>
+          <span>Best streak</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="two-col">
+      <section class="card detail-card" aria-live="polite">
+        <div class="card-head">
+          <div>
+            <h2 class="mono-head"><span class="sq"></span>Selected Day</h2>
+            <p class="muted" id="selected-date-label">Pick a day from the calendar</p>
+          </div>
+          <div class="date-input-wrap">
+            <input type="date" id="date-picker" aria-label="Select date" />
+          </div>
+        </div>
+
+        <div id="day-detail-body"></div>
+      </section>
+
+      <section class="card repos-card">
+        <div class="card-head">
+          <div>
+            <h2 class="mono-head"><span class="sq"></span>Repository Breakdown (1y)</h2>
+            <p class="muted">Public repositories with attributed activity — click any repo to open on GitHub.</p>
+          </div>
+          <input type="search" id="repo-filter" placeholder="Filter repos…" aria-label="Filter repositories" />
+        </div>
+        <div id="repo-summary-list" class="repo-list"></div>
+      </section>
+    </div>
+
+    <footer class="foot">
+      <p id="convention-note"></p>
+      <p id="privacy-note"></p>
+      <p class="muted small" id="updated-note"></p>
+    </footer>
+  </main>
+
+  <div class="tooltip" id="tooltip" role="tooltip" hidden></div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

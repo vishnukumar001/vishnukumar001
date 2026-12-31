@@ -63,12 +63,12 @@ jobs:
       - name: Commit updated assets (only if changed)
         if: steps.fetch.outcome == 'success'
         run: |
-          if git diff --quiet -- profile/assets/generated README.md; then
-            echo "No SVG or README link changes detected — skipping commit."
+          if git diff --quiet -- profile/assets/generated dashboard/data/contributions.json README.md; then
+            echo "No SVG, dashboard data, or README link changes detected — skipping commit."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/assets/generated README.md
-          git commit -m "chore(profile): refresh animated SVG cards [skip ci]"
+          git add profile/assets/generated dashboard/data/contributions.json README.md
+          git commit -m "chore(profile): refresh animated SVG cards and contribution data [skip ci]"
           git push
