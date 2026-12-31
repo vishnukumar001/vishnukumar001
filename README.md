@@ -72,6 +72,31 @@
 
 <br />
 
+<div align="left">
+
+### Focus Areas
+
+Computer Science student building practical systems across **Cybersecurity & Offensive Security Research**, **AI Agents & Automation Engineering**, **Python & Full-Stack Software Development**, and **Networking & Security Analysis**.
+
+---
+
+### YUNA — Personal Autonomous Intelligence
+
+Meet **YUNA**, my personal autonomous AI desktop companion and defensive cybersecurity copilot. Built to combine real-time voice intelligence, desktop automation, browser interaction, and explainable security research in one unified application.
+
+- **Repository:** [github.com/vishnukumar001/YUNA-AI](https://github.com/vishnukumar001/YUNA-AI)
+- **Key Capabilities:**
+  - Real-time full-duplex Indian female voice interaction (`Gemini Live`, `AudioWorkletNode`, configurable `"Hey Yuna"` wake word)
+  - 240-tool Python FastAPI desktop control agent with voice/two-step safety confirmations & encrypted `AES-256-GCM` secret vault
+  - Defensive Cybersecurity Copilot (7-field URL security scanner, PSL brand-impersonation guard, SSRF checks, phishing/code triage, Sigma rule generator, and Streamable HTTP MCP server)
+  - Context-aware browser automation (Playwright + isolated proxy) and structured persistent memory
+- **Technology Stack:** `Electron` · `React 19` · `TypeScript` · `Tailwind CSS` · `Node.js / Express` · `Python / FastAPI` · `Gemini Live` · `Playwright` · `MCP`
+- **Architecture:** Electron / React UI ⇄ Express & WebSocket Bridge (`server.ts`) ⇄ Gemini Live & Multi-Provider Router / FastAPI Desktop Agent (`240 tools`) / MCP Server
+
+</div>
+
+<br />
+
 <!-- CARD 8: SOCIAL LINKS -->
 <!-- LINKS:START -->
 <img src="./profile/assets/generated/links-header.svg" width="100%" alt="Social and contact links" />
