@@ -134,7 +134,7 @@ function renderMotif(motif, baseX, baseY) {
       '20102',
     ];
   } else if (motif === 'pulse') {
-    // Audio/voice wave bars (YASHI AI)
+    // Audio/voice wave bars (YUNA AI)
     pattern = [
       '00100',
       '01210',
@@ -357,7 +357,7 @@ export function generateProjectsSvg({ config, data, forceMode = null }) {
       x: 28,
       y: 34,
       command: '$ ls ./featured-projects',
-      subtitle: 'Curated portfolio: LAST ZONE, HACKMATE AI (private), STITCH INNOVATION, and YASHI AI',
+      subtitle: 'Curated portfolio: LAST ZONE, HACKMATE AI (private), STITCH INNOVATION, and YUNA AI',
     })}
     ${isSample ? sampleBadge(W - 28, 18, 'SAMPLE DATA') : ''}
     ${cardsMarkup}
@@ -367,7 +367,7 @@ export function generateProjectsSvg({ config, data, forceMode = null }) {
     width: W,
     height: H,
     title: `${config.identity.fullName} — Project Portfolio`,
-    desc: 'Four featured repositories: LAST ZONE, HACKMATE AI (private), STITCH INNOVATION, and YASHI AI.',
+    desc: 'Four featured repositories: LAST ZONE, HACKMATE AI (private), STITCH INNOVATION, and YUNA AI.',
     style: buildSvgStyle(config.theme, CARD_ANIM_CSS, forceMode),
     body,
   });
