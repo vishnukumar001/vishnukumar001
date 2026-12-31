@@ -179,8 +179,8 @@
       <rect x="148.0" y="154.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.770s" />
       <rect x="168.0" y="154.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.785s" />
       <rect x="188.0" y="154.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.800s" />
-      <rect x="208.0" y="154.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.815s" />
-      <rect x="28.0" y="174.0" width="16.5" height="16.5" rx="3.5" fill="#3178C6" class="lang-sq" style="animation-delay:0.830s" />
+      <rect x="208.0" y="154.0" width="16.5" height="16.5" rx="3.5" fill="#E34C26" class="lang-sq" style="animation-delay:0.815s" />
+      <rect x="28.0" y="174.0" width="16.5" height="16.5" rx="3.5" fill="#E34C26" class="lang-sq" style="animation-delay:0.830s" />
       <rect x="48.0" y="174.0" width="16.5" height="16.5" rx="3.5" fill="#E34C26" class="lang-sq" style="animation-delay:0.845s" />
       <rect x="68.0" y="174.0" width="16.5" height="16.5" rx="3.5" fill="#E34C26" class="lang-sq" style="animation-delay:0.860s" />
       <rect x="88.0" y="174.0" width="16.5" height="16.5" rx="3.5" fill="#E34C26" class="lang-sq" style="animation-delay:0.875s" />
@@ -204,8 +204,8 @@
       <rect x="48.0" y="214.0" width="16.5" height="16.5" rx="3.5" fill="#E34C26" class="lang-sq" style="animation-delay:1.145s" />
       <rect x="68.0" y="214.0" width="16.5" height="16.5" rx="3.5" fill="#E34C26" class="lang-sq" style="animation-delay:1.160s" />
       <rect x="88.0" y="214.0" width="16.5" height="16.5" rx="3.5" fill="#E34C26" class="lang-sq" style="animation-delay:1.175s" />
-      <rect x="108.0" y="214.0" width="16.5" height="16.5" rx="3.5" fill="#E34C26" class="lang-sq" style="animation-delay:1.190s" />
-      <rect x="128.0" y="214.0" width="16.5" height="16.5" rx="3.5" fill="#E34C26" class="lang-sq" style="animation-delay:1.205s" />
+      <rect x="108.0" y="214.0" width="16.5" height="16.5" rx="3.5" fill="#3572A5" class="lang-sq" style="animation-delay:1.190s" />
+      <rect x="128.0" y="214.0" width="16.5" height="16.5" rx="3.5" fill="#3572A5" class="lang-sq" style="animation-delay:1.205s" />
       <rect x="148.0" y="214.0" width="16.5" height="16.5" rx="3.5" fill="#3572A5" class="lang-sq" style="animation-delay:1.220s" />
       <rect x="168.0" y="214.0" width="16.5" height="16.5" rx="3.5" fill="#3572A5" class="lang-sq" style="animation-delay:1.235s" />
       <rect x="188.0" y="214.0" width="16.5" height="16.5" rx="3.5" fill="#3572A5" class="lang-sq" style="animation-delay:1.250s" />
@@ -223,9 +223,9 @@
       <rect x="28.0" y="254.0" width="16.5" height="16.5" rx="3.5" fill="#3572A5" class="lang-sq" style="animation-delay:1.430s" />
       <rect x="48.0" y="254.0" width="16.5" height="16.5" rx="3.5" fill="#3572A5" class="lang-sq" style="animation-delay:1.445s" />
       <rect x="68.0" y="254.0" width="16.5" height="16.5" rx="3.5" fill="#3572A5" class="lang-sq" style="animation-delay:1.460s" />
-      <rect x="88.0" y="254.0" width="16.5" height="16.5" rx="3.5" fill="#3572A5" class="lang-sq" style="animation-delay:1.475s" />
-      <rect x="108.0" y="254.0" width="16.5" height="16.5" rx="3.5" fill="#3572A5" class="lang-sq" style="animation-delay:1.490s" />
-      <rect x="128.0" y="254.0" width="16.5" height="16.5" rx="3.5" fill="#3572A5" class="lang-sq" style="animation-delay:1.505s" />
+      <rect x="88.0" y="254.0" width="16.5" height="16.5" rx="3.5" fill="#E3B341" class="lang-sq" style="animation-delay:1.475s" />
+      <rect x="108.0" y="254.0" width="16.5" height="16.5" rx="3.5" fill="#E3B341" class="lang-sq" style="animation-delay:1.490s" />
+      <rect x="128.0" y="254.0" width="16.5" height="16.5" rx="3.5" fill="#E3B341" class="lang-sq" style="animation-delay:1.505s" />
       <rect x="148.0" y="254.0" width="16.5" height="16.5" rx="3.5" fill="#E3B341" class="lang-sq" style="animation-delay:1.520s" />
       <rect x="168.0" y="254.0" width="16.5" height="16.5" rx="3.5" fill="#E3B341" class="lang-sq" style="animation-delay:1.535s" />
       <rect x="188.0" y="254.0" width="16.5" height="16.5" rx="3.5" fill="#663399" class="lang-sq" style="animation-delay:1.550s" />
@@ -240,8 +240,8 @@
             <text x="19" y="1" class="text-main" font-size="12.5" font-weight="600">TypeScript</text>
             <!-- Proportional bar -->
             <rect x="128" y="-7" width="128" height="7" rx="3" fill="var(--empty)" opacity="0.7" />
-            <rect x="128" y="-7" width="64.9" height="7" rx="3" fill="#3178C6" />
-            <text x="340" y="1" text-anchor="end" class="mono text-muted" font-size="11.5" font-weight="600">50.7%</text>
+            <rect x="128" y="-7" width="62.7" height="7" rx="3" fill="#3178C6" />
+            <text x="340" y="1" text-anchor="end" class="mono text-muted" font-size="11.5" font-weight="600">49.0%</text>
           </g>
         </g>
       <g transform="translate(262, 108)">
@@ -250,8 +250,8 @@
             <text x="19" y="1" class="text-main" font-size="12.5" font-weight="600">HTML</text>
             <!-- Proportional bar -->
             <rect x="128" y="-7" width="128" height="7" rx="3" fill="var(--empty)" opacity="0.7" />
-            <rect x="128" y="-7" width="32.1" height="7" rx="3" fill="#E34C26" />
-            <text x="340" y="1" text-anchor="end" class="mono text-muted" font-size="11.5" font-weight="600">25.1%</text>
+            <rect x="128" y="-7" width="31.2" height="7" rx="3" fill="#E34C26" />
+            <text x="340" y="1" text-anchor="end" class="mono text-muted" font-size="11.5" font-weight="600">24.4%</text>
           </g>
         </g>
       <g transform="translate(262, 132)">
@@ -260,8 +260,8 @@
             <text x="19" y="1" class="text-main" font-size="12.5" font-weight="600">Python</text>
             <!-- Proportional bar -->
             <rect x="128" y="-7" width="128" height="7" rx="3" fill="var(--empty)" opacity="0.7" />
-            <rect x="128" y="-7" width="25.7" height="7" rx="3" fill="#3572A5" />
-            <text x="340" y="1" text-anchor="end" class="mono text-muted" font-size="11.5" font-weight="600">20.1%</text>
+            <rect x="128" y="-7" width="24.8" height="7" rx="3" fill="#3572A5" />
+            <text x="340" y="1" text-anchor="end" class="mono text-muted" font-size="11.5" font-weight="600">19.4%</text>
           </g>
         </g>
       <g transform="translate(262, 156)">
@@ -270,8 +270,8 @@
             <text x="19" y="1" class="text-main" font-size="12.5" font-weight="600">JavaScript</text>
             <!-- Proportional bar -->
             <rect x="128" y="-7" width="128" height="7" rx="3" fill="var(--empty)" opacity="0.7" />
-            <rect x="128" y="-7" width="3.0" height="7" rx="3" fill="#E3B341" />
-            <text x="340" y="1" text-anchor="end" class="mono text-muted" font-size="11.5" font-weight="600">2.0%</text>
+            <rect x="128" y="-7" width="6.4" height="7" rx="3" fill="#E3B341" />
+            <text x="340" y="1" text-anchor="end" class="mono text-muted" font-size="11.5" font-weight="600">5.0%</text>
           </g>
         </g>
       <g transform="translate(262, 180)">
@@ -281,7 +281,7 @@
             <!-- Proportional bar -->
             <rect x="128" y="-7" width="128" height="7" rx="3" fill="var(--empty)" opacity="0.7" />
             <rect x="128" y="-7" width="3.0" height="7" rx="3" fill="#663399" />
-            <text x="340" y="1" text-anchor="end" class="mono text-muted" font-size="11.5" font-weight="600">1.4%</text>
+            <text x="340" y="1" text-anchor="end" class="mono text-muted" font-size="11.5" font-weight="600">1.5%</text>
           </g>
         </g>
       <g transform="translate(262, 204)">
@@ -291,7 +291,7 @@
             <!-- Proportional bar -->
             <rect x="128" y="-7" width="128" height="7" rx="3" fill="var(--empty)" opacity="0.7" />
             <rect x="128" y="-7" width="3.0" height="7" rx="3" fill="#3FB950" />
-            <text x="340" y="1" text-anchor="end" class="mono text-muted" font-size="11.5" font-weight="600">0.3%</text>
+            <text x="340" y="1" text-anchor="end" class="mono text-muted" font-size="11.5" font-weight="600">0.2%</text>
           </g>
         </g>
       <g transform="translate(262, 228)">

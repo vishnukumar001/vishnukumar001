@@ -40,7 +40,7 @@
 
 <!-- CARD 7: PROJECT PORTFOLIO (4 INDEPENDENTLY CLICKABLE CARDS) -->
 <!-- PROJECTS:START -->
-<img src="./profile/assets/generated/projects-header.svg" width="100%" alt="Featured Projects — LAST ZONE, HACKMATE AI, STITCH INNOVATION, YASHI AI" />
+<img src="./profile/assets/generated/projects-header.svg" width="100%" alt="Featured Projects — LAST ZONE, HACKMATE AI, STITCH INNOVATION, YUNA AI" />
 
 <table width="100%" cellspacing="0" cellpadding="0" border="0">
   <tr>
@@ -62,8 +62,8 @@
       </a>
     </td>
     <td width="50%" valign="top" style="padding:12px 0 0 6px; border:none;">
-      <a href="https://github.com/vishnukumar001/Yashi">
-        <img src="./profile/assets/generated/project-yashi-ai.svg" width="100%" alt="YASHI AI — Personal AI assistant combining desktop interaction, voice intelligence, automation &amp; modular AI integrations. (Public repository)" />
+      <a href="https://github.com/vishnukumar001/YUNA-AI">
+        <img src="./profile/assets/generated/project-yuna-ai.svg" width="100%" alt="YUNA AI — Personal autonomous AI desktop companion &amp; defensive cybersecurity copilot. (Public repository)" />
       </a>
     </td>
   </tr>

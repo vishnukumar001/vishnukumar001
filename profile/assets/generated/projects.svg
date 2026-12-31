@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="472" viewBox="0 0 1280 472" fill="none" role="img" aria-label="Vishnu Kumar — Project Portfolio">
   <title>Vishnu Kumar — Project Portfolio</title>
-  <desc>Four featured repositories: LAST ZONE, HACKMATE AI (private), STITCH INNOVATION, and YASHI AI.</desc>
+  <desc>Four featured repositories: LAST ZONE, HACKMATE AI (private), STITCH INNOVATION, and YUNA AI.</desc>
   <style>
     
     :root {
@@ -115,7 +115,7 @@
   </style>
   
     <rect x="0.5" y="0.5" width="1279" height="471" rx="14" class="card-bg" />
-    <rect x="28" y="24" width="10" height="10" rx="2" fill="var(--accent)" /><text x="46" y="34" class="mono text-main" font-size="13" font-weight="700" letter-spacing="0.04em">$ ls ./featured-projects</text><text x="46" y="52" class="text-muted" font-size="12">Curated portfolio: LAST ZONE, HACKMATE AI (private), STITCH INNOVATION, and YASHI AI</text>
+    <rect x="28" y="24" width="10" height="10" rx="2" fill="var(--accent)" /><text x="46" y="34" class="mono text-main" font-size="13" font-weight="700" letter-spacing="0.04em">$ ls ./featured-projects</text><text x="46" y="52" class="text-muted" font-size="12">Curated portfolio: LAST ZONE, HACKMATE AI (private), STITCH INNOVATION, and YUNA AI</text>
     
     <g transform="translate(28.0, 74.0)"><g class="proj-card" style="animation-delay:0.08s">
     <rect x="0.5" y="0.5" width="601.0" height="179.0" rx="14" class="card-bg" />
@@ -309,7 +309,7 @@
   </g></g>
 
     <!-- Category eyebrow & visibility pill -->
-    <text x="78" y="31" class="mono text-subtle" font-size="9.8" font-weight="700" letter-spacing="0.06em">PERSONAL AI ASSISTANT</text>
+    <text x="78" y="31" class="mono text-subtle" font-size="9.8" font-weight="700" letter-spacing="0.06em">AI COMPANION · CYBER COPILOT</text>
 
     <!-- Visibility badge top right -->
     <g transform="translate(526.0, 18)">
@@ -318,8 +318,8 @@
     </g>
 
     <!-- Title & repo path -->
-    <text x="78" y="54" class="text-main" font-size="18.5" font-weight="800" letter-spacing="0.01em">YASHI AI</text>
-    <text x="78" y="70" class="mono text-subtle" font-size="10.5">vishnukumar001/Yashi</text>
+    <text x="78" y="54" class="text-main" font-size="18.5" font-weight="800" letter-spacing="0.01em">YUNA AI</text>
+    <text x="78" y="70" class="mono text-subtle" font-size="10.5">vishnukumar001/YUNA-AI</text>
 
     <!-- Language / Private indicator -->
     <g transform="translate(424.0, 31)">
@@ -328,8 +328,8 @@
         </g>
 
     <!-- Description -->
-    <text x="22" y="99" class="text-muted" font-size="12.5">Personal AI assistant combining desktop interaction, voice</text>
-    <text x="22" y="117" class="text-muted" font-size="12.5">intelligence, automation &amp; modular AI integrations.</text>
+    <text x="22" y="99" class="text-muted" font-size="12.5">Personal autonomous AI desktop companion &amp; defensive</text>
+    <text x="22" y="117" class="text-muted" font-size="12.5">cybersecurity copilot.</text>
 
     <!-- Tags -->
     <g transform="translate(22.0, 138)">

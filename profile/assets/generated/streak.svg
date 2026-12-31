@@ -114,8 +114,8 @@
         <rect x="0" y="0" width="397.3" height="60" rx="9" class="card-alt" />
         <rect x="0" y="10" width="3.5" height="40" rx="1.75" fill="var(--lvl-2)" />
         <text x="16" y="22" class="mono text-subtle" font-size="10.2" font-weight="700" letter-spacing="0.06em">TOTAL CONTRIBUTIONS (1Y)</text>
-        <text x="16" y="45" class="mono" fill="var(--text)" font-size="20" font-weight="800">53</text>
-        <text x="383.3" y="44" text-anchor="end" class="mono text-muted" font-size="10.8">19 active days · max 8/day</text>
+        <text x="16" y="45" class="mono" fill="var(--text)" font-size="20" font-weight="800">60</text>
+        <text x="383.3" y="44" text-anchor="end" class="mono text-muted" font-size="10.8">20 active days · max 8/day</text>
       </g>
 <g transform="translate(441.3, 66)">
         <rect x="0" y="0" width="397.3" height="60" rx="9" class="card-alt" />
@@ -126,13 +126,13 @@
       </g>
 <g transform="translate(854.7, 66)">
         <rect x="0" y="0" width="397.3" height="60" rx="9" class="card-alt" />
-        <rect x="0" y="10" width="3.5" height="40" rx="1.75" fill="var(--lvl-1)" />
+        <rect x="0" y="10" width="3.5" height="40" rx="1.75" fill="var(--green)" />
         <text x="16" y="22" class="mono text-subtle" font-size="10.2" font-weight="700" letter-spacing="0.06em">CURRENT STREAK</text>
-        <text x="16" y="45" class="mono" fill="var(--text)" font-size="20" font-weight="800">0 days</text>
-        <text x="383.3" y="44" text-anchor="end" class="mono text-muted" font-size="10.8">First: Jul 11 · Last: Dec 27</text>
+        <text x="16" y="45" class="mono" fill="var(--green)" font-size="20" font-weight="800">1 day</text>
+        <text x="383.3" y="44" text-anchor="end" class="mono text-muted" font-size="10.8">Dec 31 – Dec 31</text>
       </g>
 
-    <text x="28" y="148" class="mono text-muted" font-size="10.6">History: 2025: 1 contrib (1 active day)  ·  2026: 53 contribs (19 active days)  |  Total active days: 20</text>
+    <text x="28" y="148" class="mono text-muted" font-size="10.6">History: 2025: 1 contrib (1 active day)  ·  2026: 60 contribs (20 active days)  |  Total active days: 21</text>
     <text x="28" y="164" class="mono text-subtle" font-size="10">
       Streak rule: consecutive UTC days with ≥ 1 contribution; active days ≠ total contributions.
     </text>

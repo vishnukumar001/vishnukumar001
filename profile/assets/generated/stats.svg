@@ -187,7 +187,7 @@
         <rect x="113.8" y="92.0" width="11" height="11" rx="2.4" fill="var(--lvl-4)" class="stat-blk" style="animation-delay:0.65s" />
         <text x="105.8" y="80.0" text-anchor="middle" class="mono text-main" font-size="19" font-weight="800">49</text>
         <text x="105.8" y="252" text-anchor="middle" class="mono text-main" font-size="11" font-weight="700" letter-spacing="0.06em">COMMITS</text>
-        <text x="105.8" y="267" text-anchor="middle" class="mono text-subtle" font-size="10">public</text>
+        <text x="105.8" y="267" text-anchor="middle" class="mono text-subtle" font-size="10">1y incl. private</text>
       </g>
 <g>
         <rect x="226.3" y="218.0" width="11" height="11" rx="2.4" fill="var(--empty)" opacity="0.48" />
@@ -317,14 +317,14 @@
         <rect x="505.3" y="148.0" width="11" height="11" rx="2.4" fill="var(--lvl-4)" class="stat-blk" style="animation-delay:0.85s" />
         <rect x="518.8" y="148.0" width="11" height="11" rx="2.4" fill="var(--lvl-4)" class="stat-blk" style="animation-delay:0.85s" />
         <rect x="532.3" y="148.0" width="11" height="11" rx="2.4" fill="var(--lvl-4)" class="stat-blk" style="animation-delay:0.85s" />
-        <text x="524.3" y="136.0" text-anchor="middle" class="mono text-main" font-size="15.5" font-weight="800">1★ · 8</text>
+        <text x="524.3" y="136.0" text-anchor="middle" class="mono text-main" font-size="15.5" font-weight="800">1★ · 9</text>
         <text x="524.3" y="252" text-anchor="middle" class="mono text-main" font-size="11" font-weight="700" letter-spacing="0.06em">STARS / REPOS</text>
-        <text x="524.3" y="267" text-anchor="middle" class="mono text-subtle" font-size="10">8 public repos</text>
+        <text x="524.3" y="267" text-anchor="middle" class="mono text-subtle" font-size="10">9 public repos</text>
       </g>
 
     <!-- Footnote -->
     <text x="24" y="296" class="mono text-subtle" font-size="10">
-      Scale: logarithmic (min 2 blocks for non-zero values) · source: rest+calendar
+      Scale: logarithmic (min 2 blocks for non-zero values) · source: graphql
     </text>
   
 </svg>

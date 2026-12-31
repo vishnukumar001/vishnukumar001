@@ -227,12 +227,12 @@
           <rect x="50.5" y="-5.5" width="11" height="11" rx="2.5" fill="var(--lvl-2)" stroke="var(--card)" stroke-width="2" />
           
           <!-- Hash -->
-          <text x="84" y="4" class="mono text-accent" font-size="12.5" font-weight="700">c7aeadc</text>
+          <text x="84" y="4" class="mono text-accent" font-size="12.5" font-weight="700">cec347b</text>
           
           <!-- Message -->
-          <text x="154" y="4" class="mono text-main" font-size="13">build(yashi): desktop AI companion &amp; cybersecurity co-pilot</text>
+          <text x="154" y="4" class="mono text-main" font-size="13">build(yuna): personal autonomous AI &amp; cybersecurity copilot</text>
           <!-- Right-aligned date -->
-          <text x="1242" y="4" text-anchor="end" class="mono text-muted" font-size="11.5">Oct 21 2026</text>
+          <text x="1242" y="4" text-anchor="end" class="mono text-muted" font-size="11.5">Dec 31 2026</text>
         </g>
       </g>
 <g transform="translate(0, 257)">
