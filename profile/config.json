@@ -5,8 +5,8 @@
     "displayName": "VISHNU",
     "handle": "@vishnukumar001",
     "role": "CYBERSECURITY ENGINEERING",
-    "subrole": "AI Automation · AI Agents · Software Dev",
-    "education": "B.Tech CSE · GLA University, Mathura",
+    "subrole": "AI Automation \u00b7 AI Agents \u00b7 Software Dev",
+    "education": "B.Tech CSE \u00b7 GLA University, Mathura",
     "locationFallback": "GLA University, Mathura",
     "tagline": "Breaking things to understand how to protect them.",
     "focusNote": "Interests: Cybersecurity, Penetration Testing, IDS, AI Agents, API Integration"
@@ -17,8 +17,8 @@
     "crop": {
       "left": 0.25,
       "top": 0.0,
-      "width": 0.50,
-      "height": 0.50
+      "width": 0.5,
+      "height": 0.5
     },
     "contrast": 1.18,
     "gamma": 1.0,
@@ -40,7 +40,13 @@
       "accentBright": "#FF7B72",
       "accentSoft": "#F85149",
       "emptyCell": "#21262D",
-      "levels": ["#21262D", "#4A1E24", "#7D232A", "#BA3238", "#FF5A5F"],
+      "levels": [
+        "#21262D",
+        "#4A1E24",
+        "#7D232A",
+        "#BA3238",
+        "#FF5A5F"
+      ],
       "portraitShades": [
         "#21262D",
         "#451A20",
@@ -66,7 +72,13 @@
       "accentBright": "#E5484D",
       "accentSoft": "#FA4549",
       "emptyCell": "#EBEDF0",
-      "levels": ["#EBEDF0", "#FFD6D8", "#FFA3A8", "#EB5B62", "#CF222E"],
+      "levels": [
+        "#EBEDF0",
+        "#FFD6D8",
+        "#FFA3A8",
+        "#EB5B62",
+        "#CF222E"
+      ],
       "portraitShades": [
         "#EBEDF0",
         "#5B1319",
@@ -86,10 +98,10 @@
     "entries": [
       {
         "hash": "head",
-        "tag": "HEAD → main",
+        "tag": "HEAD \u2192 main",
         "date": "Now",
         "type": "focus",
-        "message": "focus(cyber): B.Tech CSE @ GLA University — cybersecurity & AI agents"
+        "message": "focus(cyber): B.Tech CSE @ GLA University \u2014 cybersecurity & AI agents"
       },
       {
         "hash": "learn",
@@ -102,7 +114,7 @@
         "repo": "stitch_nexora_code_ai_platform",
         "type": "feat",
         "fallbackDate": "2026-11",
-        "message": "ship(ai): NEXORA Code — AST-slicing AI coding agent w/ provider routing"
+        "message": "ship(ai): NEXORA Code \u2014 AST-slicing AI coding agent w/ provider routing"
       },
       {
         "hash": "repo",
@@ -113,10 +125,10 @@
       },
       {
         "hash": "repo",
-        "repo": "Yashi",
+        "repo": "YUNA-AI",
         "type": "feat",
         "fallbackDate": "2026-10",
-        "message": "build(yashi): desktop AI companion & cybersecurity co-pilot"
+        "message": "build(yuna): personal autonomous AI & cybersecurity copilot"
       },
       {
         "hash": "repo",
@@ -128,22 +140,102 @@
     ]
   },
   "stack": [
-    { "id": "python", "label": "Python", "category": "Language", "icon": "siPython" },
-    { "id": "java", "label": "Java", "category": "Language", "icon": "custom:java" },
-    { "id": "cpp", "label": "C++", "category": "Language", "icon": "siCplusplus" },
-    { "id": "linux", "label": "Linux", "category": "Systems", "icon": "siLinux" },
-    { "id": "git", "label": "Git", "category": "VCS", "icon": "siGit" },
-    { "id": "github", "label": "GitHub", "category": "Platform", "icon": "siGithub" },
-    { "id": "react", "label": "React", "category": "Web Dev", "icon": "siReact" },
-    { "id": "typescript", "label": "TypeScript", "category": "Language", "icon": "siTypescript" },
-    { "id": "cybersecurity", "label": "Cybersec", "category": "Domain", "icon": "custom:shield" },
-    { "id": "pentesting", "label": "Pentest", "category": "Domain", "icon": "custom:target" },
-    { "id": "ids", "label": "IDS / Sec", "category": "Domain", "icon": "custom:radar" },
-    { "id": "ai-agents", "label": "AI Agents", "category": "Interest", "icon": "custom:agent" },
-    { "id": "api", "label": "APIs", "category": "Interest", "icon": "custom:api" },
-    { "id": "webdev", "label": "Web Dev", "category": "Skill", "icon": "siHtml5" },
-    { "id": "javascript", "label": "JavaScript", "category": "Language", "icon": "siJavascript" },
-    { "id": "bash", "label": "Bash", "category": "Systems", "icon": "siGnubash" }
+    {
+      "id": "python",
+      "label": "Python",
+      "category": "Language",
+      "icon": "siPython"
+    },
+    {
+      "id": "java",
+      "label": "Java",
+      "category": "Language",
+      "icon": "custom:java"
+    },
+    {
+      "id": "cpp",
+      "label": "C++",
+      "category": "Language",
+      "icon": "siCplusplus"
+    },
+    {
+      "id": "linux",
+      "label": "Linux",
+      "category": "Systems",
+      "icon": "siLinux"
+    },
+    {
+      "id": "git",
+      "label": "Git",
+      "category": "VCS",
+      "icon": "siGit"
+    },
+    {
+      "id": "github",
+      "label": "GitHub",
+      "category": "Platform",
+      "icon": "siGithub"
+    },
+    {
+      "id": "react",
+      "label": "React",
+      "category": "Web Dev",
+      "icon": "siReact"
+    },
+    {
+      "id": "typescript",
+      "label": "TypeScript",
+      "category": "Language",
+      "icon": "siTypescript"
+    },
+    {
+      "id": "cybersecurity",
+      "label": "Cybersec",
+      "category": "Domain",
+      "icon": "custom:shield"
+    },
+    {
+      "id": "pentesting",
+      "label": "Pentest",
+      "category": "Domain",
+      "icon": "custom:target"
+    },
+    {
+      "id": "ids",
+      "label": "IDS / Sec",
+      "category": "Domain",
+      "icon": "custom:radar"
+    },
+    {
+      "id": "ai-agents",
+      "label": "AI Agents",
+      "category": "Interest",
+      "icon": "custom:agent"
+    },
+    {
+      "id": "api",
+      "label": "APIs",
+      "category": "Interest",
+      "icon": "custom:api"
+    },
+    {
+      "id": "webdev",
+      "label": "Web Dev",
+      "category": "Skill",
+      "icon": "siHtml5"
+    },
+    {
+      "id": "javascript",
+      "label": "JavaScript",
+      "category": "Language",
+      "icon": "siJavascript"
+    },
+    {
+      "id": "bash",
+      "label": "Bash",
+      "category": "Systems",
+      "icon": "siGnubash"
+    }
   ],
   "projects": [
     {
@@ -155,10 +247,14 @@
       "repository_url": "https://github.com/vishnukumar001/LAST-ZONE",
       "visibility": "public",
       "autoSyncName": true,
-      "category": "SURVIVAL ARENA · GAME DEV",
+      "category": "SURVIVAL ARENA \u00b7 GAME DEV",
       "description": "3D third-person survival shooter built with Three.js, TypeScript, and Vite.",
       "language": "TypeScript",
-      "tags": ["Three.js", "TypeScript", "Vite"],
+      "tags": [
+        "Three.js",
+        "TypeScript",
+        "Vite"
+      ],
       "icon": "target",
       "motif": "arena",
       "featured": true,
@@ -176,7 +272,11 @@
       "category": "AI HACKATHON PLATFORM",
       "description": "AI-powered hackathon workspace for problem research, idea evaluation & architecture.",
       "language": null,
-      "tags": ["AI Platform", "Hackathons", "Workspace"],
+      "tags": [
+        "AI Platform",
+        "Hackathons",
+        "Workspace"
+      ],
       "icon": "agent",
       "motif": "nodes",
       "featured": true,
@@ -191,28 +291,36 @@
       "repository_url": "https://github.com/vishnukumar001/stitch_nexora_code_ai_platform",
       "visibility": "public",
       "autoSyncName": true,
-      "category": "AI CODING AGENT · NEXORA",
+      "category": "AI CODING AGENT \u00b7 NEXORA",
       "description": "Token-efficient AI coding agent featuring AST slicing & multi-provider routing.",
       "language": "HTML",
-      "tags": ["AI Agents", "AST Slicing", "DevTools"],
+      "tags": [
+        "AI Agents",
+        "AST Slicing",
+        "DevTools"
+      ],
       "icon": "terminal",
       "motif": "blocks",
       "featured": true,
       "enabled": true
     },
     {
-      "id": "yashi-ai",
+      "id": "yuna-ai",
       "owner": "vishnukumar001",
       "repo_id": 1373345059,
-      "name": "YASHI AI",
-      "repo": "Yashi",
-      "repository_url": "https://github.com/vishnukumar001/Yashi",
+      "name": "YUNA AI",
+      "repo": "YUNA-AI",
+      "repository_url": "https://github.com/vishnukumar001/YUNA-AI",
       "visibility": "public",
       "autoSyncName": true,
-      "category": "PERSONAL AI ASSISTANT",
-      "description": "Personal AI assistant combining desktop interaction, voice intelligence, automation & modular AI integrations.",
+      "category": "AI COMPANION \u00b7 CYBER COPILOT",
+      "description": "Personal autonomous AI desktop companion & defensive cybersecurity copilot.",
       "language": "TypeScript",
-      "tags": ["Electron", "Gemini Live", "Python"],
+      "tags": [
+        "Electron",
+        "Gemini Live",
+        "Python"
+      ],
       "icon": "shield",
       "motif": "pulse",
       "featured": true,
