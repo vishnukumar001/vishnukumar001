@@ -100,9 +100,6 @@
     </td>
   </tr>
 </table>
-<p>
-  <sub><a href="https://dreamy-elf-82a6a8.netlify.app/">Website</a>&nbsp;·&nbsp;<a href="https://x.com/rudra_cyb">X</a></sub>
-</p>
 <!-- LINKS:END -->
 
 <br />
