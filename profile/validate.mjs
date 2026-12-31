@@ -25,7 +25,7 @@ const EXPECTED_CARDS = [
   'project-last-zone.svg',
   'project-hackmate-ai.svg',
   'project-stitch-innovation.svg',
-  'project-yashi-ai.svg',
+  'project-yuna-ai.svg',
   'links-header.svg',
   'links.svg',
   'link-github.svg',
